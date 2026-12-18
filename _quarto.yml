@@ -1,0 +1,25 @@
+project:
+  type: website
+  output-dir: docs
+
+website:
+  title: "Интернет-манифесты"
+
+author: "Дарья Видякина"
+date: 2026-12-01
+date-format: "MMMM YYYY"
+lang: ru
+
+format:
+  html:
+    theme: cosmo
+    toc: true
+    toc-title: "Содержание"
+    code-fold: false
+    code-copy: true
+    page-layout: full
+
+execute:
+  enabled: false
+  echo: true
+  warning: false

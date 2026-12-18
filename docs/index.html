@@ -1,0 +1,2937 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="ru" xml:lang="ru"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.11.9">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+<meta name="author" content="Дарья Видякина">
+
+<title>Интернет-манифесты до и после появления ChatGPT – Интернет-манифесты</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+/* CSS for syntax highlighting */
+html { -webkit-text-size-adjust: 100%; }
+pre > code.sourceCode { white-space: pre; position: relative; }
+pre > code.sourceCode > span { display: inline-block; line-height: 1.25; }
+pre > code.sourceCode > span:empty { height: 1.2em; }
+.sourceCode { overflow: visible; }
+code.sourceCode > span { color: inherit; text-decoration: inherit; }
+div.sourceCode { margin: 1em 0; }
+pre.sourceCode { margin: 0; }
+@media screen {
+div.sourceCode { overflow: auto; }
+}
+@media print {
+pre > code.sourceCode { white-space: pre-wrap; }
+pre > code.sourceCode > span { text-indent: -5em; padding-left: 5em; }
+}
+pre.numberSource code
+  { counter-reset: source-line 0; }
+pre.numberSource code > span
+  { position: relative; left: -4em; counter-increment: source-line; }
+pre.numberSource code > span > a:first-child::before
+  { content: counter(source-line);
+    position: relative; left: -1em; text-align: right; vertical-align: baseline;
+    border: none; display: inline-block;
+    -webkit-touch-callout: none; -webkit-user-select: none;
+    -khtml-user-select: none; -moz-user-select: none;
+    -ms-user-select: none; user-select: none;
+    padding: 0 4px; width: 4em;
+  }
+pre.numberSource { margin-left: 3em;  padding-left: 4px; }
+div.sourceCode
+  {   }
+@media screen {
+pre > code.sourceCode > span > a:first-child::before { text-decoration: underline; }
+}
+</style>
+
+
+<script src="https://cdn.jsdelivr.net/npm/jquery@3.5.1/dist/jquery.min.js" integrity="sha384-ZvpUoO/+PpLXR1lu4jmpXWu80pZlYUAfxl5NsBMWOEPSjUn/6Z/hRTt8+pR6L4N2" crossorigin="anonymous"></script><script src="site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="site_libs/clipboard/clipboard.min.js"></script>
+<script src="site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="site_libs/quarto-search/fuse.min.js"></script>
+<script src="site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="./">
+<script src="site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
+<script src="site_libs/quarto-html/popper.min.js"></script>
+<script src="site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="site_libs/quarto-html/anchor.min.js"></script>
+<link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="site_libs/bootstrap/bootstrap-56996c7b5257095e64120a8d6d543cad.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "sidebar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "start",
+  "type": "textbox",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "Поиск не дал результатов",
+    "search-matching-documents-text": "Результаты поиска",
+    "search-copy-link-title": "Скопировать ссылку",
+    "search-hide-matches-text": "Скрыть дополнительные результаты",
+    "search-more-match-text": "дополнительный результат в этом документе",
+    "search-more-matches-text": "дополнительных результата(-ов) в этом документе",
+    "search-clear-button-title": "Очистить",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Отменить",
+    "search-submit-button-title": "Найти",
+    "search-label": "Поиск"
+  }
+}</script>
+<script src="https://cdn.jsdelivr.net/npm/requirejs@2.3.6/require.min.js" integrity="sha384-c9c+LnTbwQ3aujuU7ULEPVvgLs+Fn6fJUvIGTsuu1ZcCf11fiEubah0ttpca4ntM sha384-6V1/AdqZRWk1KAlWbKBlGhN7VG4iE/yAZcO6NZPMF8od0vukrvr0tg4qY6NSrItx" crossorigin="anonymous"></script>
+
+<script type="application/javascript">define('jquery', [],function() {return window.jQuery;})</script>
+
+
+</head>
+
+<body class="quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a>
+
+<div id="quarto-search-results"></div>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-full">
+<!-- sidebar -->
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" aria-labelledby="toc-title" class="toc-active">
+    <h2 id="toc-title">Содержание</h2>
+   
+  <ul>
+  <li><a href="#загрузка-первичный-анализ-метаданных" id="toc-загрузка-первичный-анализ-метаданных" class="nav-link active" data-scroll-target="#загрузка-первичный-анализ-метаданных">1. Загрузка, первичный анализ метаданных</a>
+  <ul class="collapse">
+  <li><a href="#информация-для-контекста-из-readme-датасета" id="toc-информация-для-контекста-из-readme-датасета" class="nav-link" data-scroll-target="#информация-для-контекста-из-readme-датасета">1.1. Информация для контекста из README датасета</a></li>
+  <li><a href="#ограничения-исходного-датасета" id="toc-ограничения-исходного-датасета" class="nav-link" data-scroll-target="#ограничения-исходного-датасета">1.2.Ограничения исходного датасета</a></li>
+  </ul></li>
+  <li><a href="#формирование-исследовательской-выборки" id="toc-формирование-исследовательской-выборки" class="nav-link" data-scroll-target="#формирование-исследовательской-выборки">2. Формирование исследовательской выборки</a></li>
+  <li><a href="#отбор-документов" id="toc-отбор-документов" class="nav-link" data-scroll-target="#отбор-документов">3. Отбор документов</a></li>
+  <li><a href="#сбор-текстового-корпуса" id="toc-сбор-текстового-корпуса" class="nav-link" data-scroll-target="#сбор-текстового-корпуса">4. Сбор текстового корпуса</a></li>
+  <li><a href="#объединение-метаданных-и-текстов" id="toc-объединение-метаданных-и-текстов" class="nav-link" data-scroll-target="#объединение-метаданных-и-текстов">5. Объединение метаданных и текстов</a></li>
+  <li><a href="#векторизация-текста" id="toc-векторизация-текста" class="nav-link" data-scroll-target="#векторизация-текста">6. Векторизация текста</a></li>
+  <li><a href="#рассчитываем-косинусную-близость" id="toc-рассчитываем-косинусную-близость" class="nav-link" data-scroll-target="#рассчитываем-косинусную-близость">7. Рассчитываем косинусную близость</a>
+  <ul class="collapse">
+  <li><a href="#агрегирование-косинусной-близости-по-годам" id="toc-агрегирование-косинусной-близости-по-годам" class="nav-link" data-scroll-target="#агрегирование-косинусной-близости-по-годам">7.1. Агрегирование косинусной близости по годам</a></li>
+  <li><a href="#бонус-tf-idf" id="toc-бонус-tf-idf" class="nav-link" data-scroll-target="#бонус-tf-idf">БОНУС: TF-IDF</a></li>
+  </ul></li>
+  <li><a href="#иерархическая-кластеризация" id="toc-иерархическая-кластеризация" class="nav-link" data-scroll-target="#иерархическая-кластеризация">8. Иерархическая кластеризация</a></li>
+  <li><a href="#выводы" id="toc-выводы" class="nav-link" data-scroll-target="#выводы">Выводы</a>
+  <ul class="collapse">
+  <li><a href="#о-выбранных-двух-кластерах" id="toc-о-выбранных-двух-кластерах" class="nav-link" data-scroll-target="#о-выбранных-двух-кластерах">О выбранных двух кластерах</a></li>
+  <li><a href="#в-целом-о-манифестах" id="toc-в-целом-о-манифестах" class="nav-link" data-scroll-target="#в-целом-о-манифестах">В целом о манифестах</a></li>
+  <li><a href="#перспективы-исследования" id="toc-перспективы-исследования" class="nav-link" data-scroll-target="#перспективы-исследования">Перспективы исследования</a></li>
+  </ul></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content column-page-left" id="quarto-document-content" tabindex="-1">
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title">Интернет-манифесты до и после появления ChatGPT</h1>
+</div>
+
+
+
+<div class="quarto-title-meta column-page-left">
+
+    <div>
+    <div class="quarto-title-meta-heading">Автор</div>
+    <div class="quarto-title-meta-contents">
+             <p>Дарья Видякина </p>
+          </div>
+  </div>
+    
+    <div>
+    <div class="quarto-title-meta-heading">Дата публикации</div>
+    <div class="quarto-title-meta-contents">
+      <p class="date">декабрь 2026</p>
+    </div>
+  </div>
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<p>С распространением интернета в 1990-х возник вопрос о том, кто должен определять правила жизни в цифровой среде: государство, компании или сами пользователи. В 1996 году в ответ на принятие закона о телекоммуникациях в США Джон Перри Барлоу опубликовал <a href="https://www.eff.org/cyberspace-independence">“Декларацию независимости киберпространства”</a>, в которой выступил против государственного контроля над цифровой средой. Манифест стал одной из форм участия в дискуссии о будущем интернета. К этому жанру обращаются программисты, художники, активисты и другие участники интернет-культуры. Через манифесты они выражают свое несогласие с устройством цифровой среды и предлагают собственное видение того, каким должен быть интернет, поэтому интернет-манифесты интересны как источники по истории цифровой культуры.</p>
+<p>Сравнение текстов разных лет позволяет проследить, как менялись представления пользователей об интернете и какие идеи сохраняли значение при смене технологий. Публичный запуск ChatGPT в ноябре 2022 года служит хронологической границей исследования, потому что распространение генеративного ИИ поставило новые вопросы об авторстве, производстве информации и роли человека в цифровой среде.</p>
+<p><strong>Цель исследования</strong> — выяснить, отличаются ли по содержанию интернет-манифесты, написанные после появления ChatGPT, от манифестов предыдущих лет.</p>
+<p><strong>Исследовательский вопрос:</strong> образуют ли интернет-манифесты 2023–2024 отдельные группы по близости векторных представлений или сохраняют сходство с манифестами 1985–2021?</p>
+<p><strong>Материал исследования</strong> — датасет <em>Internet Manifestos (1974–2024) Anya Shchetvina</em> и тексты манифестов, которые были собраны по ссылкам из датасета.</p>
+<p><strong>Источник:</strong> <a href="https://zenodo.org/records/22129697">Internet Manifestos (1974–2024)</a></p>
+<p><strong>Методы исследования:</strong></p>
+<ul>
+<li>Векторный анализ и косинусная близость между текстами</li>
+<li>Иерархическая кластеризация</li>
+<li>Качественный анализ</li>
+</ul>
+<p><strong>Основные визуализации:</strong></p>
+<ol type="1">
+<li>Тепловая карта средней косинусной близости манифестов по годам</li>
+<li>Дендрограмма с цветовым обозначением периодов публикации</li>
+</ol>
+<section id="загрузка-первичный-анализ-метаданных" class="level2">
+<h2 class="anchored" data-anchor-id="загрузка-первичный-анализ-метаданных">1. Загрузка, первичный анализ метаданных</h2>
+<p>Загружаем таблицу метаданных интернет-манифестов, знакомимся со структурой и проверяем наличие пропущенных значений.</p>
+<div id="3125217b-c333-4418-a8a5-e457b8e69998" class="cell" data-execution_count="22">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb1"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> pandas <span class="im">as</span> pd</span>
+<span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a><span class="im">from</span> pathlib <span class="im">import</span> Path</span>
+<span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> matplotlib.pyplot <span class="im">as</span> plt</span>
+<span id="cb1-4"><a href="#cb1-4" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> re</span>
+<span id="cb1-5"><a href="#cb1-5" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-6"><a href="#cb1-6" aria-hidden="true" tabindex="-1"></a>metadata_path <span class="op">=</span> Path(<span class="st">"data"</span>) <span class="op">/</span> <span class="st">"Internet Manifestos (1974-2024).xlsx"</span></span>
+<span id="cb1-7"><a href="#cb1-7" aria-hidden="true" tabindex="-1"></a><span class="cf">if</span> <span class="kw">not</span> metadata_path.exists():</span>
+<span id="cb1-8"><a href="#cb1-8" aria-hidden="true" tabindex="-1"></a>    metadata_path <span class="op">=</span> Path.home() <span class="op">/</span> <span class="st">"Downloads"</span> <span class="op">/</span> metadata_path.name</span>
+<span id="cb1-9"><a href="#cb1-9" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-10"><a href="#cb1-10" aria-hidden="true" tabindex="-1"></a>df <span class="op">=</span> pd.read_excel(</span>
+<span id="cb1-11"><a href="#cb1-11" aria-hidden="true" tabindex="-1"></a>    metadata_path,</span>
+<span id="cb1-12"><a href="#cb1-12" aria-hidden="true" tabindex="-1"></a>    sheet_name<span class="op">=</span><span class="st">"main"</span></span>
+<span id="cb1-13"><a href="#cb1-13" aria-hidden="true" tabindex="-1"></a>)</span>
+<span id="cb1-14"><a href="#cb1-14" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-15"><a href="#cb1-15" aria-hidden="true" tabindex="-1"></a>df.columns <span class="op">=</span> df.columns.<span class="bu">str</span>.strip()</span>
+<span id="cb1-16"><a href="#cb1-16" aria-hidden="true" tabindex="-1"></a>df.head()</span></code></pre></div><button title="Скопировать текст" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-display" data-execution_count="22">
+<div>
+
+
+<table class="dataframe caption-top table table-sm table-striped small" data-border="1">
+<thead>
+<tr class="header">
+<th data-quarto-table-cell-role="th"></th>
+<th data-quarto-table-cell-role="th">title</th>
+<th data-quarto-table-cell-role="th">date</th>
+<th data-quarto-table-cell-role="th">updated publication date or dates</th>
+<th data-quarto-table-cell-role="th">resource types (COAR term)</th>
+<th data-quarto-table-cell-role="th">resource types_note</th>
+<th data-quarto-table-cell-role="th">Internet Archive hyperlink</th>
+<th data-quarto-table-cell-role="th">original URL</th>
+<th data-quarto-table-cell-role="th">other URL</th>
+<th data-quarto-table-cell-role="th">country of offline presentation or distribution</th>
+<th data-quarto-table-cell-role="th">type of authorship</th>
+<th data-quarto-table-cell-role="th">language</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<th data-quarto-table-cell-role="th">0</th>
+<td>computer lib</td>
+<td>1974</td>
+<td>-</td>
+<td>book</td>
+<td>-</td>
+<td>https://archive.org/details/computer-lib-dream...</td>
+<td>-</td>
+<td>https://archive.org/details/computer-lib-dream...</td>
+<td>US</td>
+<td>person</td>
+<td>en</td>
+</tr>
+<tr class="even">
+<th data-quarto-table-cell-role="th">1</th>
+<td>The GNU Manifesto</td>
+<td>1985</td>
+<td>1993, 2003, 2005</td>
+<td>magazine article</td>
+<td>-</td>
+<td>https://web.archive.org/web/20000831192001/htt...</td>
+<td>-</td>
+<td>http://gnu.ist.utl.pt/gnu/manifesto.html</td>
+<td>US</td>
+<td>person</td>
+<td>en, cs, de, es, fr, it, ko, nl, pl, pt, sr, sv...</td>
+</tr>
+<tr class="odd">
+<th data-quarto-table-cell-role="th">2</th>
+<td>The Conscience of a Hacker (The Hacker Manifesto)</td>
+<td>1986</td>
+<td>-</td>
+<td>magazine article</td>
+<td>a text within a BBS-distributed "phyle" (Phrack)</td>
+<td>https://web.archive.org/web/20260725100945/htt...</td>
+<td>-</td>
+<td>http://phrack.org/issues/7/3.html</td>
+<td>US</td>
+<td>person</td>
+<td>en</td>
+</tr>
+<tr class="even">
+<th data-quarto-table-cell-role="th">3</th>
+<td>Manifesto for the Unstable Media</td>
+<td>1987</td>
+<td>-</td>
+<td>newspaper article, image, text</td>
+<td>a postbox leaflet, a newspaper ad, a poster</td>
+<td>https://web.archive.org/web/20260115234737/htt...</td>
+<td>-</td>
+<td>https://v2.nl/articles/manifesto-for-the-unsta...</td>
+<td>NL</td>
+<td>collective</td>
+<td>nl, en</td>
+</tr>
+<tr class="odd">
+<th data-quarto-table-cell-role="th">4</th>
+<td>The Crypto Anarchist Manifesto</td>
+<td>1988</td>
+<td>1992</td>
+<td>text</td>
+<td>a printed flyer</td>
+<td>https://web.archive.org/web/20090306231958/htt...</td>
+<td>-</td>
+<td>https://groups.csail.mit.edu/mac/classes/6.805...</td>
+<td>US</td>
+<td>person</td>
+<td>en</td>
+</tr>
+</tbody>
+</table>
+
+</div>
+</div>
+</div>
+<div id="e1080220-717e-42fb-aa1a-4afaad3003fd" class="cell" data-execution_count="24">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb2"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a>df.isna().<span class="bu">sum</span>()</span></code></pre></div><button title="Скопировать текст" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-display" data-execution_count="24">
+<pre><code>title                                               0
+date                                                0
+updated publication date or dates                   0
+resource types (COAR term)                          0
+resource types_note                                 0
+Internet Archive hyperlink                          0
+original URL                                        0
+other URL                                           0
+country of offline presentation or distribution    50
+type of authorship                                  0
+language                                            0
+dtype: int64</code></pre>
+</div>
+</div>
+<section id="информация-для-контекста-из-readme-датасета" class="level3">
+<h3 class="anchored" data-anchor-id="информация-для-контекста-из-readme-датасета">1.1. Информация для контекста из README датасета</h3>
+<p>Датасет представляет собой библиографические метаданные 137 интернет-манифестов, опубликованных в период с 1974 по 2024 год, которые касаются интернета или связанных с ним идентичностей, технологий, практик и политик. Корпус на английском языке. Набор данных предназначен в первую очередь для исследований в области культурной веб-истории. Он был создан в рамках докторского исследовательского проекта «От романтического утопизма до поэтики операбельности: Интернет-манифесты с 1974 по 2024 год». В диссертации задается вопрос о том, как исторически изменились медиа-свойства интернет-манифестов – как жанр переходит от печатных листовок и текстовых файлов через веб-сайты и сообщения в блогах, и как это влияет на риторику и эстетику.</p>
+</section>
+<section id="ограничения-исходного-датасета" class="level3">
+<h3 class="anchored" data-anchor-id="ограничения-исходного-датасета">1.2.Ограничения исходного датасета</h3>
+<p><strong>Репрезентативность.</strong> Датасет составлен исследовательницей Анной Щетвиной и имеет изначально цель для качественного, а не количественного исследования, поэтому полученные результаты относятся к исследуемому корпусу и не могут быть распространены на жанр интернет-манифестов в целом.</p>
+<p><strong>Языковое ограничение.</strong> В README сказано, что датасет включены только тексты, написанные или распространявшиеся на английском языке, хотя по URL ссылкам встречаются тексты и на другом языке.</p>
+<p><strong>Особенности отбора.</strong> Список документов составлен на основе существующих подборок манифестов, а затем расширялся методом снежного кома: через ссылки, рекомендации других исследователей и читателей. Состав корпуса зависит от принципов отбора предыдущих коллекций.</p>
+<p><strong>Неравномерное хронологическое распределение.</strong> Количество документов по годам отражает особенности поиска и сохранности текстов, а не реальное количество написанных манифестов. Особенно широко представлены документы 2020-х годов, которые легче обнаружить. Ранние тексты, распространявшиеся в печатном виде и через BBS, оставили меньше доступных цифровых следов.</p>
+<p><strong>Границы жанра.</strong> Интернет-манифест не имеет единого формального признака, позволяющего однозначно определить принадлежность текста к жанру. В датасет включены художественные, активистские, маркетинговые и другие программные тексты, соответствующие как минимум двум критериям, установленным составительницей (о них можно почитать в README).</p>
+<p><strong>Датировка.</strong> Год первой публикации определяется по указанию авторов, наиболее ранней доступной архивной копии или первому обнаруженному упоминанию текста, поэтому не все даты обладают одинаковой степенью точности. Кроме того, некоторые манифесты существуют в нескольких редакциях.</p>
+<p><strong>Доступность и сохранность текстов.</strong> Датасет зависит от сохранности веб-страниц и копий в Internet Archive. Архивные копии могут быть удалены или содержать неполные версии текстов. Доступная редакция документа не всегда совпадает с его первоначальной публикацией.</p>
+</section>
+</section>
+<section id="формирование-исследовательской-выборки" class="level2">
+<h2 class="anchored" data-anchor-id="формирование-исследовательской-выборки">2. Формирование исследовательской выборки</h2>
+<div id="f2a22f47-dd7d-4911-b317-879ffc992270" class="cell" data-execution_count="29">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb4"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb4-1"><a href="#cb4-1" aria-hidden="true" tabindex="-1"></a><span class="co"># Распределение по форматам/ жанрам и годам публикации</span></span>
+<span id="cb4-2"><a href="#cb4-2" aria-hidden="true" tabindex="-1"></a>display(df[<span class="st">"resource types (COAR term)"</span>].value_counts())</span>
+<span id="cb4-3"><a href="#cb4-3" aria-hidden="true" tabindex="-1"></a>df[<span class="st">"date"</span>].value_counts().sort_index().plot(kind<span class="op">=</span><span class="st">"bar"</span>, figsize<span class="op">=</span>(<span class="dv">15</span>, <span class="dv">4</span>))</span>
+<span id="cb4-4"><a href="#cb4-4" aria-hidden="true" tabindex="-1"></a>plt.title(<span class="st">"Internet manifestos by year"</span>)</span>
+<span id="cb4-5"><a href="#cb4-5" aria-hidden="true" tabindex="-1"></a>plt.xlabel(<span class="st">"Year"</span>)</span>
+<span id="cb4-6"><a href="#cb4-6" aria-hidden="true" tabindex="-1"></a>plt.ylabel(<span class="st">"Number of documents"</span>)</span>
+<span id="cb4-7"><a href="#cb4-7" aria-hidden="true" tabindex="-1"></a>plt.tight_layout()</span>
+<span id="cb4-8"><a href="#cb4-8" aria-hidden="true" tabindex="-1"></a>plt.show()</span></code></pre></div><button title="Скопировать текст" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-display">
+<pre><code>resource types (COAR term)
+website                                              64
+blog post                                            20
+text                                                 13
+book                                                  9
+magazine article                                      7
+report                                                3
+journal article                                       3
+conference presentation, website                      2
+book part                                             2
+conference output, text                               1
+artistic work, blog post                              1
+newspaper article, image, text                        1
+website, lecture                                      1
+website, artistic work, moving image, still image     1
+blog post, conference output                          1
+website, blog post                                    1
+magazine article, still image                         1
+artistic work, moving image, book part                1
+website, text                                         1
+artistic work, still image, moving image              1
+website, artistic work                                1
+artistic work, image, text                            1
+conference presentation, text, website                1
+blog post, conference output, artistic work           1
+Name: count, dtype: int64</code></pre>
+</div>
+<div class="cell-output cell-output-display">
+<div>
+<figure class="figure">
+<p><img src="index_files/figure-html/cell-4-output-2.png" class="img-fluid figure-img"></p>
+</figure>
+</div>
+</div>
+</div>
+<p>График и таблица показывают неоднородность документов по форматам публикации и годам. Наиболее распространенными форматами являются веб-сайты (64), записи в блогах (20) и материалы категории <code>text</code> (13). Различия в форматах, объеме и тематическом составе документов могут влиять на результаты сравнения.</p>
+</section>
+<section id="отбор-документов" class="level2">
+<h2 class="anchored" data-anchor-id="отбор-документов">3. Отбор документов</h2>
+<p>Исключаем записи с типом <code>book</code> или <code>report</code> (не удалось извлечь данные), а также ранее определенные тематические исключения (документы, посвященные гендерной и сексуальной идентичности и киберфеминизму). Это ограничение выборки в рамках этого проекта. Части книг (<code>book part</code>) сохраняем.</p>
+<div id="69f6e768-ca59-4ab7-bf93-1a3ae8afa945" class="cell" data-execution_count="33">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb6"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb6-1"><a href="#cb6-1" aria-hidden="true" tabindex="-1"></a><span class="co"># Исключаем книги и отчеты</span></span>
+<span id="cb6-2"><a href="#cb6-2" aria-hidden="true" tabindex="-1"></a>corpus <span class="op">=</span> df[<span class="op">~</span>df[<span class="st">"resource types (COAR term)"</span>].isin([<span class="st">"book"</span>, <span class="st">"report"</span>])].copy()</span>
+<span id="cb6-3"><a href="#cb6-3" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb6-4"><a href="#cb6-4" aria-hidden="true" tabindex="-1"></a><span class="co"># Исключаем документы по тематическим критериям</span></span>
+<span id="cb6-5"><a href="#cb6-5" aria-hidden="true" tabindex="-1"></a>excluded_topics <span class="op">=</span> [</span>
+<span id="cb6-6"><a href="#cb6-6" aria-hidden="true" tabindex="-1"></a>    <span class="dv">6</span>, <span class="dv">10</span>, <span class="dv">14</span>, <span class="dv">54</span>, <span class="dv">60</span>, <span class="dv">64</span>, <span class="dv">65</span>,</span>
+<span id="cb6-7"><a href="#cb6-7" aria-hidden="true" tabindex="-1"></a>    <span class="dv">66</span>, <span class="dv">67</span>, <span class="dv">68</span>, <span class="dv">69</span>, <span class="dv">84</span>, <span class="dv">102</span>, <span class="dv">123</span></span>
+<span id="cb6-8"><a href="#cb6-8" aria-hidden="true" tabindex="-1"></a>]</span>
+<span id="cb6-9"><a href="#cb6-9" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb6-10"><a href="#cb6-10" aria-hidden="true" tabindex="-1"></a>corpus <span class="op">=</span> corpus.drop(excluded_topics)</span>
+<span id="cb6-11"><a href="#cb6-11" aria-hidden="true" tabindex="-1"></a>corpus[<span class="st">"source_id"</span>] <span class="op">=</span> corpus.index</span>
+<span id="cb6-12"><a href="#cb6-12" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb6-13"><a href="#cb6-13" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="st">"Исходное количество документов"</span>, <span class="bu">len</span>(df))</span>
+<span id="cb6-14"><a href="#cb6-14" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="st">"Исключено"</span>, <span class="bu">len</span>(df) <span class="op">-</span> <span class="bu">len</span>(corpus))</span>
+<span id="cb6-15"><a href="#cb6-15" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="st">"Отобрано"</span>, <span class="bu">len</span>(corpus))</span>
+<span id="cb6-16"><a href="#cb6-16" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb6-17"><a href="#cb6-17" aria-hidden="true" tabindex="-1"></a>corpus[<span class="st">"resource types (COAR term)"</span>].value_counts()</span></code></pre></div><button title="Скопировать текст" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-stdout">
+<pre><code>Исходное количество документов 138
+Исключено 26
+Отобрано 112</code></pre>
+</div>
+<div class="cell-output cell-output-display" data-execution_count="33">
+<pre><code>resource types (COAR term)
+website                                     59
+blog post                                   18
+text                                        12
+magazine article                             6
+journal article                              3
+book part                                    2
+conference presentation, website             2
+website, text                                1
+website, blog post                           1
+artistic work, blog post                     1
+magazine article, still image                1
+website, artistic work                       1
+newspaper article, image, text               1
+conference presentation, text, website       1
+conference output, text                      1
+artistic work, still image, moving image     1
+website, lecture                             1
+Name: count, dtype: int64</code></pre>
+</div>
+</div>
+</section>
+<section id="сбор-текстового-корпуса" class="level2">
+<h2 class="anchored" data-anchor-id="сбор-текстового-корпуса">4. Сбор текстового корпуса</h2>
+<p>Сбор текстов по метаданным из датасета проводился в полуавтоматическом режиме в отдельной тетрадке (здесь представлен и проверен снова код). Для загрузки веб-страниц использовалась библиотека <code>requests</code>, для разбора HTML и извлечения текста – <code>BeautifulSoup</code>и<code>Selenium</code>. Стоит учитывать, что манифесты размещены на сайтах с различной HTML-структурой, использовать единый селектор для извлечения основного текста было сложно, поэтому извлекалось текстовое содержимое всего элемента <code>body</code>.</p>
+<p>Для каждого документа последовательно проверялись ссылки на оригинальную публикацию, архивную копию Internet Archive и альтернативные источники, указанные в датасете. Полученные тексты сохранялись в формате TXT.</p>
+<p>Статус <code>collected</code> означает, что удалось получить и сохранить непустой текст страницы, но не гарантирует его соответствия метаданным, полноты и отсутствия постороннего содержимого. Собранные тексты дополнительно корректировались вручную: удалялись элементы навигации и другие материалы, не относящиеся к манифесту. В случае неудачного автоматического извлечения тексты копировались вручную. Для документов, опубликованных на других языках, подбирались англоязычные версии. Проверялись не все текты, поэтому это следует учитывать как ограничение исследования.</p>
+<div id="727467e6-465d-4ab3-ab46-56da1de55cce" class="cell" data-execution_count="353">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb9"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb9-1"><a href="#cb9-1" aria-hidden="true" tabindex="-1"></a><span class="op">%</span>pip install selenium</span></code></pre></div><button title="Скопировать текст" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-stdout">
+<pre><code>Requirement already satisfied: selenium in /opt/anaconda3/lib/python3.12/site-packages (4.52.0)
+Requirement already satisfied: certifi&gt;=2026.10.23 in /opt/anaconda3/lib/python3.12/site-packages (from selenium) (2026.10.23)
+Requirement already satisfied: trio&lt;1.0,&gt;=0.31.0 in /opt/anaconda3/lib/python3.12/site-packages (from selenium) (0.35.0)
+Requirement already satisfied: trio-websocket&lt;1.0,&gt;=0.12.2 in /opt/anaconda3/lib/python3.12/site-packages (from selenium) (0.12.2)
+Requirement already satisfied: typing_extensions&lt;5.0,&gt;=4.15.0 in /opt/anaconda3/lib/python3.12/site-packages (from selenium) (4.16.0)
+Requirement already satisfied: urllib3&lt;3.0,&gt;=2.6.3 in /opt/anaconda3/lib/python3.12/site-packages (from urllib3[socks]&lt;3.0,&gt;=2.6.3-&gt;selenium) (2.8.0)
+Requirement already satisfied: websocket-client&lt;2.0,&gt;=1.8.0 in /opt/anaconda3/lib/python3.12/site-packages (from selenium) (1.8.0)
+Requirement already satisfied: attrs&gt;=23.2.0 in /opt/anaconda3/lib/python3.12/site-packages (from trio&lt;1.0,&gt;=0.31.0-&gt;selenium) (26.1.0)
+Requirement already satisfied: sortedcontainers in /opt/anaconda3/lib/python3.12/site-packages (from trio&lt;1.0,&gt;=0.31.0-&gt;selenium) (2.4.0)
+Requirement already satisfied: idna in /opt/anaconda3/lib/python3.12/site-packages (from trio&lt;1.0,&gt;=0.31.0-&gt;selenium) (3.21)
+Requirement already satisfied: outcome in /opt/anaconda3/lib/python3.12/site-packages (from trio&lt;1.0,&gt;=0.31.0-&gt;selenium) (1.3.0.post0)
+Requirement already satisfied: sniffio&gt;=1.3.0 in /opt/anaconda3/lib/python3.12/site-packages (from trio&lt;1.0,&gt;=0.31.0-&gt;selenium) (1.3.0)
+Requirement already satisfied: wsproto&gt;=0.14 in /opt/anaconda3/lib/python3.12/site-packages (from trio-websocket&lt;1.0,&gt;=0.12.2-&gt;selenium) (1.3.2)
+Requirement already satisfied: pysocks!=1.5.7,&lt;2.0,&gt;=1.5.6 in /opt/anaconda3/lib/python3.12/site-packages (from urllib3[socks]&lt;3.0,&gt;=2.6.3-&gt;selenium) (1.7.1)
+Requirement already satisfied: h11&lt;1,&gt;=0.16.0 in /opt/anaconda3/lib/python3.12/site-packages (from wsproto&gt;=0.14-&gt;trio-websocket&lt;1.0,&gt;=0.12.2-&gt;selenium) (0.16.0)
+Note: you may need to restart the kernel to use updated packages.</code></pre>
+</div>
+</div>
+<div id="dd7882ec-4aea-4e5f-b182-b50d9e69a39a" class="cell" data-execution_count="355">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb11"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb11-1"><a href="#cb11-1" aria-hidden="true" tabindex="-1"></a><span class="im">from</span> selenium <span class="im">import</span> webdriver</span>
+<span id="cb11-2"><a href="#cb11-2" aria-hidden="true" tabindex="-1"></a><span class="im">from</span> selenium.webdriver.common.by <span class="im">import</span> By</span>
+<span id="cb11-3"><a href="#cb11-3" aria-hidden="true" tabindex="-1"></a><span class="im">from</span> selenium.common.exceptions <span class="im">import</span> WebDriverException</span>
+<span id="cb11-4"><a href="#cb11-4" aria-hidden="true" tabindex="-1"></a><span class="im">from</span> pathlib <span class="im">import</span> Path</span>
+<span id="cb11-5"><a href="#cb11-5" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> time</span>
+<span id="cb11-6"><a href="#cb11-6" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> re</span>
+<span id="cb11-7"><a href="#cb11-7" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb11-8"><a href="#cb11-8" aria-hidden="true" tabindex="-1"></a>raw_path <span class="op">=</span> Path.home() <span class="op">/</span> <span class="st">"Desktop"</span> <span class="op">/</span> <span class="st">"manifestos_selenium"</span></span>
+<span id="cb11-9"><a href="#cb11-9" aria-hidden="true" tabindex="-1"></a>raw_path.mkdir(exist_ok<span class="op">=</span><span class="va">True</span>)</span></code></pre></div><button title="Скопировать текст" class="code-copy-button"><i class="bi"></i></button></div>
+</div>
+<div id="572bccb9-2d76-49bc-916b-ba226101f4ff" class="cell" data-execution_count="357">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb12"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb12-1"><a href="#cb12-1" aria-hidden="true" tabindex="-1"></a><span class="co"># Извлекаем отображаемый текст веб-страницы</span></span>
+<span id="cb12-2"><a href="#cb12-2" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> get_text(driver, url):</span>
+<span id="cb12-3"><a href="#cb12-3" aria-hidden="true" tabindex="-1"></a>    driver.get(url)</span>
+<span id="cb12-4"><a href="#cb12-4" aria-hidden="true" tabindex="-1"></a>    time.sleep(<span class="dv">2</span>)</span>
+<span id="cb12-5"><a href="#cb12-5" aria-hidden="true" tabindex="-1"></a>    text <span class="op">=</span> driver.find_element(By.TAG_NAME, <span class="st">"body"</span>).text</span>
+<span id="cb12-6"><a href="#cb12-6" aria-hidden="true" tabindex="-1"></a>    <span class="cf">return</span> text</span>
+<span id="cb12-7"><a href="#cb12-7" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb12-8"><a href="#cb12-8" aria-hidden="true" tabindex="-1"></a>driver <span class="op">=</span> webdriver.Chrome()</span>
+<span id="cb12-9"><a href="#cb12-9" aria-hidden="true" tabindex="-1"></a>driver.set_page_load_timeout(<span class="dv">30</span>)</span>
+<span id="cb12-10"><a href="#cb12-10" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb12-11"><a href="#cb12-11" aria-hidden="true" tabindex="-1"></a>results <span class="op">=</span> []</span>
+<span id="cb12-12"><a href="#cb12-12" aria-hidden="true" tabindex="-1"></a><span class="cf">try</span>:</span>
+<span id="cb12-13"><a href="#cb12-13" aria-hidden="true" tabindex="-1"></a>    <span class="cf">for</span> i, row <span class="kw">in</span> corpus.iterrows():</span>
+<span id="cb12-14"><a href="#cb12-14" aria-hidden="true" tabindex="-1"></a>        title <span class="op">=</span> <span class="bu">str</span>(row[<span class="st">"title"</span>])</span>
+<span id="cb12-15"><a href="#cb12-15" aria-hidden="true" tabindex="-1"></a>        filename <span class="op">=</span> re.sub(<span class="vs">r'</span><span class="pp">[</span><span class="ch">\\</span><span class="pp">/:*?"&lt;&gt;|]</span><span class="vs">'</span>, <span class="st">"_"</span>, title)</span>
+<span id="cb12-16"><a href="#cb12-16" aria-hidden="true" tabindex="-1"></a>        file_path <span class="op">=</span> raw_path <span class="op">/</span> <span class="ss">f"</span><span class="sc">{</span>i<span class="sc">}</span><span class="ss">_</span><span class="sc">{</span>filename<span class="sc">}</span><span class="ss">.txt"</span></span>
+<span id="cb12-17"><a href="#cb12-17" aria-hidden="true" tabindex="-1"></a>        status <span class="op">=</span> <span class="st">"failed"</span></span>
+<span id="cb12-18"><a href="#cb12-18" aria-hidden="true" tabindex="-1"></a>        selected_url <span class="op">=</span> <span class="va">None</span></span>
+<span id="cb12-19"><a href="#cb12-19" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb12-20"><a href="#cb12-20" aria-hidden="true" tabindex="-1"></a>        <span class="cf">for</span> column <span class="kw">in</span> [<span class="st">"original URL"</span>, <span class="st">"Internet Archive hyperlink"</span>, <span class="st">"other URL"</span>]:</span>
+<span id="cb12-21"><a href="#cb12-21" aria-hidden="true" tabindex="-1"></a>            url <span class="op">=</span> row[column]</span>
+<span id="cb12-22"><a href="#cb12-22" aria-hidden="true" tabindex="-1"></a>            <span class="cf">if</span> pd.isna(url):</span>
+<span id="cb12-23"><a href="#cb12-23" aria-hidden="true" tabindex="-1"></a>                <span class="cf">continue</span></span>
+<span id="cb12-24"><a href="#cb12-24" aria-hidden="true" tabindex="-1"></a>            url <span class="op">=</span> <span class="bu">str</span>(url).strip()</span>
+<span id="cb12-25"><a href="#cb12-25" aria-hidden="true" tabindex="-1"></a>            <span class="cf">if</span> <span class="kw">not</span> url.startswith((<span class="st">"http://"</span>, <span class="st">"https://"</span>)):</span>
+<span id="cb12-26"><a href="#cb12-26" aria-hidden="true" tabindex="-1"></a>                <span class="cf">continue</span></span>
+<span id="cb12-27"><a href="#cb12-27" aria-hidden="true" tabindex="-1"></a>            <span class="cf">try</span>:</span>
+<span id="cb12-28"><a href="#cb12-28" aria-hidden="true" tabindex="-1"></a>                text <span class="op">=</span> get_text(driver, url)</span>
+<span id="cb12-29"><a href="#cb12-29" aria-hidden="true" tabindex="-1"></a>                <span class="cf">if</span> text.strip():</span>
+<span id="cb12-30"><a href="#cb12-30" aria-hidden="true" tabindex="-1"></a>                    file_path.write_text(text, encoding<span class="op">=</span><span class="st">"utf-8"</span>)</span>
+<span id="cb12-31"><a href="#cb12-31" aria-hidden="true" tabindex="-1"></a>                    status <span class="op">=</span> <span class="st">"collected"</span></span>
+<span id="cb12-32"><a href="#cb12-32" aria-hidden="true" tabindex="-1"></a>                    selected_url <span class="op">=</span> driver.current_url</span>
+<span id="cb12-33"><a href="#cb12-33" aria-hidden="true" tabindex="-1"></a>                    <span class="cf">break</span></span>
+<span id="cb12-34"><a href="#cb12-34" aria-hidden="true" tabindex="-1"></a>            <span class="cf">except</span> WebDriverException:</span>
+<span id="cb12-35"><a href="#cb12-35" aria-hidden="true" tabindex="-1"></a>                <span class="cf">continue</span></span>
+<span id="cb12-36"><a href="#cb12-36" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb12-37"><a href="#cb12-37" aria-hidden="true" tabindex="-1"></a>        <span class="co"># Записываем результаты сбора</span></span>
+<span id="cb12-38"><a href="#cb12-38" aria-hidden="true" tabindex="-1"></a>        results.append({</span>
+<span id="cb12-39"><a href="#cb12-39" aria-hidden="true" tabindex="-1"></a>            <span class="st">"source_id"</span>: i,</span>
+<span id="cb12-40"><a href="#cb12-40" aria-hidden="true" tabindex="-1"></a>            <span class="st">"title"</span>: title,</span>
+<span id="cb12-41"><a href="#cb12-41" aria-hidden="true" tabindex="-1"></a>            <span class="st">"filename"</span>: file_path.name,</span>
+<span id="cb12-42"><a href="#cb12-42" aria-hidden="true" tabindex="-1"></a>            <span class="st">"url"</span>: selected_url,</span>
+<span id="cb12-43"><a href="#cb12-43" aria-hidden="true" tabindex="-1"></a>            <span class="st">"status"</span>: status</span>
+<span id="cb12-44"><a href="#cb12-44" aria-hidden="true" tabindex="-1"></a>        })</span>
+<span id="cb12-45"><a href="#cb12-45" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb12-46"><a href="#cb12-46" aria-hidden="true" tabindex="-1"></a>        <span class="bu">print</span>(i, title, status)</span>
+<span id="cb12-47"><a href="#cb12-47" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb12-48"><a href="#cb12-48" aria-hidden="true" tabindex="-1"></a><span class="cf">finally</span>:</span>
+<span id="cb12-49"><a href="#cb12-49" aria-hidden="true" tabindex="-1"></a>    driver.quit()</span></code></pre></div><button title="Скопировать текст" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-stdout">
+<pre><code>1 The GNU Manifesto collected
+2 The Conscience of a Hacker (The Hacker Manifesto) collected
+3 Manifesto for the Unstable Media collected
+4 The Crypto Anarchist Manifesto collected
+5 Cyberdada Manifesto failed
+7 A Cypherpunk's Manifesto collected
+8 The Dutch Digital Citizens' Movement collected
+9 The CyberLeninist Manifesto collected
+11 Manifest: A Declaration of the Independence of Cyberspace collected
+12 The ELECTRONIC MINDS Manifesto / A Cyberpunk Manifest failed
+13 The Cyber-Psycho Manifesto collected
+15 The ABC of Tactical Media collected
+16 Workspace Manifesto collected
+17 The Piran Nettime Manifesto collected
+18 Manifeste du Web independant collected
+19 DESKTOP IS collected
+20 The Computer User‘s Bill of Rights collected
+21 Hackerethik collected
+22 Lowtech Manifesto collected
+23 The Cluetrain Manifesto collected
+25 The COMsumer Manifesto collected
+26 Neen Manifesto collected
+27 The Manifesto for Agile Software Development collected
+28 The Hacktivismo Declaration collected
+29 Wireless Commons Manifesto collected
+30 The IFLA Internet Manifesto collected
+32 The Zero Dollar Laptop Manifesto collected
+33 The Mozilla Manifesto collected
+35 Guerilla Open Access Manifesto collected
+36 The Lo-Fi Manifesto collected
+37 The Uppsala Declaration collected
+38 Greed breaks the sack in favour of a free culture of citizens who share collected
+39 A Working Class of Producers: The Piracy Manifesto collected
+40 The Cult of Done Manifesto collected
+41 The Internet Manifesto: How journalism works today. Seventeen declarations collected
+42 POwr, Broccoli and Kopimi collected
+43 Glitch Studies Manifesto failed
+44 Dead Drops Manifesto collected
+45 The Hardware Hacker Manifesto failed
+46 The Slow Media Manifesto collected
+47 Ars Industrialis Manifesto collected
+48 Open Design Manifesto collected
+50 The Critical Engineering Manifesto collected
+51 We, the Web Kids collected
+52 Iterative Book Development (IBD) Manifesto failed
+53 A CryptoParty Manifesto failed
+55 We are Anonymous failed
+56 The European Pirate Party Manifesto collected
+57 A Manifesto for the Truth collected
+58 The libbitcoin Manifesto failed
+59 #youbroketheinternet collected
+61 Manifesto for a Post-Digital Interface Criticism: Six aspects of the interface that are important to address to critically reflect contemporary digital culture collected
+62 Balconism collected
+63 The Slow Web failed
+70 Critical Interface Manifesto Work in Progress collected
+71 New Clues collected
+72 User Data Manifesto collected
+73 User Data Manifesto v2.0 collected
+74 We Lost collected
+75 The 3D Additivist Manifesto collected
+76 Art after failure collected
+77 Open Web Index Manifesto collected
+80 Tumblr Manifesto collected
+81 Manifesto: The Internet as Art failed
+82 The Perfect Medium User collected
+83 Lu's manifesto failed
+86 The Everything manifesto: A thought experiment for the
+ next billion seconds failed
+87 Small Internet Manifesto failed
+88 Sustainable Web Manifesto collected
+89 "My web manifesto" by arrowheads collected
+92 The Universal Right to Internet Access Manifesto failed
+93 Bill Of Computer User Rights collected
+94 Gildedware manifesto collected
+95 Web 2.0 SUCKS! - My manifesto and feelings of Web 2.0 collected
+96 Auzzie Jay's manifesto collected
+97 Flamed Fury's web manifesto collected
+98 The Yesterweb: Manifesto for the new web collected
+99 a MANIFESTO by Sadgirl collected
+100 web0 manifesto collected
+103 The Analog Internet collected
+105 Why is your site like this? collected
+106 "Web Manifesto" by rainmirage collected
+107 Every Website is a Shrine by Evergreen collected
+108 FRANDSZK/MANIFESTO.HTML collected
+109 SkyKristal's Manifesto collected
+110 Decolonial AI Manyfesto collected
+111 The Techno-Optimist Manifesto failed
+112 Melon’s Manifesto v1.1 collected
+113 Death of the Original Cyberspace collected
+114 International Feel "SITE MANIFESTO" collected
+115 l-chan's manifesto collected
+116 MACAQUE's Manifesto collected
+117 Wasp Nest's "Manifesto!" failed
+118 We Are Not At Crossroads. My Yesterweb Manifesto failed
+119 Neonriser's manifesto collected
+120 Web Design, Faux Nostalgia, and the Magic of the Internet failed
+121 Breaking Tweets: A Web0 Manifesto collected
+122 Manifesto by corq collected
+124 A Slow Life, DIY Media and the Indie Web collected
+125 Please, be Ugly collected
+126 EYRE's Manifesto collected
+127 "Internet manifesto" by Sadgirl failed
+128 New"Internet manifesto" by Sadgirl collected
+129 The Manifesto of MarshmelloSUCKS collected
+130 Why the social internet is unbearable now. collected
+131 The Tech We Want Manifesto collected
+132 Chapkido manifesto collected
+133 cy83rpr1mm13's manifesto collected
+134 Site Manifesto by jade-everstone collected
+135 What Is To Be Done? A Manifesto To Return To Web 1.5 failed
+136 This is Not My Side Hustle collected
+137 Daryl Sun's "Web Manifesto" collected</code></pre>
+</div>
+</div>
+</section>
+<section id="объединение-метаданных-и-текстов" class="level2">
+<h2 class="anchored" data-anchor-id="объединение-метаданных-и-текстов">5. Объединение метаданных и текстов</h2>
+<p>Спарсенные текстовые файлы сопоставляются с записями исследовательской выборки по названиям документов. В случаях, когда названия файлов отличаются от названий в исходной таблице, соответствия устанавливаются вручную. Файлы, не относящиеся к исследовательской выборке, в дальнейший анализ не включаются.</p>
+<div id="e2549f4c-eaef-48da-b9b2-d2d4057ea2f4" class="cell" data-execution_count="36">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb14"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb14-1"><a href="#cb14-1" aria-hidden="true" tabindex="-1"></a>data_dir <span class="op">=</span> Path.home() <span class="op">/</span> <span class="st">"Desktop"</span> <span class="op">/</span> <span class="st">"raw_manifestos"</span></span>
+<span id="cb14-2"><a href="#cb14-2" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb14-3"><a href="#cb14-3" aria-hidden="true" tabindex="-1"></a>raw_texts <span class="op">=</span> {}</span>
+<span id="cb14-4"><a href="#cb14-4" aria-hidden="true" tabindex="-1"></a><span class="cf">for</span> <span class="bu">file</span> <span class="kw">in</span> data_dir.glob(<span class="st">"*.txt"</span>):</span>
+<span id="cb14-5"><a href="#cb14-5" aria-hidden="true" tabindex="-1"></a>    raw_texts[<span class="bu">file</span>.stem] <span class="op">=</span> <span class="bu">file</span>.read_text(encoding<span class="op">=</span><span class="st">"utf-8-sig"</span>)</span></code></pre></div><button title="Скопировать текст" class="code-copy-button"><i class="bi"></i></button></div>
+</div>
+<div id="c6d4d44e-9362-4206-982f-ae40462b378c" class="cell" data-execution_count="38">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb15"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb15-1"><a href="#cb15-1" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> normalize_title(title):</span>
+<span id="cb15-2"><a href="#cb15-2" aria-hidden="true" tabindex="-1"></a>    title <span class="op">=</span> title.lower()</span>
+<span id="cb15-3"><a href="#cb15-3" aria-hidden="true" tabindex="-1"></a>    title <span class="op">=</span> re.sub(<span class="vs">r"</span><span class="pp">[</span><span class="dv">\W</span><span class="pp">_]</span><span class="op">+</span><span class="vs">"</span>, <span class="st">""</span>, title)</span>
+<span id="cb15-4"><a href="#cb15-4" aria-hidden="true" tabindex="-1"></a>    <span class="cf">return</span> title</span>
+<span id="cb15-5"><a href="#cb15-5" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb15-6"><a href="#cb15-6" aria-hidden="true" tabindex="-1"></a><span class="co"># Словарь нормализованных названий файлов</span></span>
+<span id="cb15-7"><a href="#cb15-7" aria-hidden="true" tabindex="-1"></a><span class="bu">file</span> <span class="op">=</span> {}</span>
+<span id="cb15-8"><a href="#cb15-8" aria-hidden="true" tabindex="-1"></a><span class="cf">for</span> title <span class="kw">in</span> raw_texts:</span>
+<span id="cb15-9"><a href="#cb15-9" aria-hidden="true" tabindex="-1"></a>    <span class="bu">file</span>[normalize_title(title)] <span class="op">=</span> title</span>
+<span id="cb15-10"><a href="#cb15-10" aria-hidden="true" tabindex="-1"></a>manifestos <span class="op">=</span> corpus.copy()</span>
+<span id="cb15-11"><a href="#cb15-11" aria-hidden="true" tabindex="-1"></a>manifestos[<span class="st">"file_title"</span>] <span class="op">=</span> (manifestos[<span class="st">"title"</span>].<span class="bu">apply</span>(normalize_title).<span class="bu">map</span>(<span class="bu">file</span>))</span>
+<span id="cb15-12"><a href="#cb15-12" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb15-13"><a href="#cb15-13" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="st">"Сопоставлено"</span>, manifestos[<span class="st">"file_title"</span>].notna().<span class="bu">sum</span>())</span>
+<span id="cb15-14"><a href="#cb15-14" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb15-15"><a href="#cb15-15" aria-hidden="true" tabindex="-1"></a><span class="co"># Выводим документы, для которых не найден файл</span></span>
+<span id="cb15-16"><a href="#cb15-16" aria-hidden="true" tabindex="-1"></a>manifestos.loc[manifestos[<span class="st">"file_title"</span>].isna(),[<span class="st">"source_id"</span>, <span class="st">"title"</span>, <span class="st">"date"</span>]]</span></code></pre></div><button title="Скопировать текст" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-stdout">
+<pre><code>Сопоставлено 105</code></pre>
+</div>
+<div class="cell-output cell-output-display" data-execution_count="38">
+<div>
+
+
+<table class="dataframe caption-top table table-sm table-striped small" data-border="1">
+<thead>
+<tr class="header">
+<th data-quarto-table-cell-role="th"></th>
+<th data-quarto-table-cell-role="th">source_id</th>
+<th data-quarto-table-cell-role="th">title</th>
+<th data-quarto-table-cell-role="th">date</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<th data-quarto-table-cell-role="th">7</th>
+<td>7</td>
+<td>A Cypherpunk's Manifesto</td>
+<td>1993</td>
+</tr>
+<tr class="even">
+<th data-quarto-table-cell-role="th">11</th>
+<td>11</td>
+<td>Manifest: A Declaration of the Independence of...</td>
+<td>1996</td>
+</tr>
+<tr class="odd">
+<th data-quarto-table-cell-role="th">18</th>
+<td>18</td>
+<td>Manifeste du Web independant</td>
+<td>1997</td>
+</tr>
+<tr class="even">
+<th data-quarto-table-cell-role="th">29</th>
+<td>29</td>
+<td>Wireless Commons Manifesto</td>
+<td>2001</td>
+</tr>
+<tr class="odd">
+<th data-quarto-table-cell-role="th">61</th>
+<td>61</td>
+<td>Manifesto for a Post-Digital Interface Critici...</td>
+<td>2014</td>
+</tr>
+<tr class="even">
+<th data-quarto-table-cell-role="th">100</th>
+<td>100</td>
+<td>web0 manifesto</td>
+<td>2022</td>
+</tr>
+<tr class="odd">
+<th data-quarto-table-cell-role="th">131</th>
+<td>131</td>
+<td>The Tech We Want Manifesto</td>
+<td>2024</td>
+</tr>
+</tbody>
+</table>
+
+</div>
+</div>
+</div>
+<div id="8888b1d0-cfe2-4d48-b242-e5079df10d33" class="cell" data-execution_count="40">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb17"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb17-1"><a href="#cb17-1" aria-hidden="true" tabindex="-1"></a>matches <span class="op">=</span> {</span>
+<span id="cb17-2"><a href="#cb17-2" aria-hidden="true" tabindex="-1"></a>    <span class="dv">7</span>: <span class="st">"RANTS: A Cypherpunk's Manifesto"</span>,</span>
+<span id="cb17-3"><a href="#cb17-3" aria-hidden="true" tabindex="-1"></a>    <span class="dv">11</span>: <span class="st">"A Declaration of the Independence of Cyberspace"</span>,</span>
+<span id="cb17-4"><a href="#cb17-4" aria-hidden="true" tabindex="-1"></a>    <span class="dv">18</span>: <span class="st">"The Indie Web Manifesto"</span>,</span>
+<span id="cb17-5"><a href="#cb17-5" aria-hidden="true" tabindex="-1"></a>    <span class="dv">29</span>: <span class="st">"The Wireless Commons Manifesto"</span>,</span>
+<span id="cb17-6"><a href="#cb17-6" aria-hidden="true" tabindex="-1"></a>    <span class="dv">61</span>: <span class="st">"Manifesto for a Post-Digital Interface Criticism"</span>,</span>
+<span id="cb17-7"><a href="#cb17-7" aria-hidden="true" tabindex="-1"></a>    <span class="dv">100</span>: <span class="st">"web0"</span>}</span>
+<span id="cb17-8"><a href="#cb17-8" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb17-9"><a href="#cb17-9" aria-hidden="true" tabindex="-1"></a><span class="co"># Добавляем соответствия по исходным индексам</span></span>
+<span id="cb17-10"><a href="#cb17-10" aria-hidden="true" tabindex="-1"></a><span class="cf">for</span> source_id, file_title <span class="kw">in</span> matches.items():</span>
+<span id="cb17-11"><a href="#cb17-11" aria-hidden="true" tabindex="-1"></a>    manifestos.loc[manifestos[<span class="st">"source_id"</span>] <span class="op">==</span> source_id, <span class="st">"file_title"</span>] <span class="op">=</span> file_title</span>
+<span id="cb17-12"><a href="#cb17-12" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb17-13"><a href="#cb17-13" aria-hidden="true" tabindex="-1"></a>manifestos[<span class="st">"text"</span>] <span class="op">=</span> manifestos[<span class="st">"file_title"</span>].<span class="bu">map</span>(raw_texts)</span>
+<span id="cb17-14"><a href="#cb17-14" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="st">"Сопоставлено"</span>, manifestos[<span class="st">"text"</span>].notna().<span class="bu">sum</span>())</span></code></pre></div><button title="Скопировать текст" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-stdout">
+<pre><code>Сопоставлено 111</code></pre>
+</div>
+</div>
+<div id="1001b0e6-c3e1-478d-a33c-d3fc1e422680" class="cell" data-execution_count="42">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb19"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb19-1"><a href="#cb19-1" aria-hidden="true" tabindex="-1"></a>manifestos[<span class="st">"text"</span>] <span class="op">=</span> manifestos[<span class="st">"file_title"</span>].<span class="bu">map</span>(raw_texts)</span>
+<span id="cb19-2"><a href="#cb19-2" aria-hidden="true" tabindex="-1"></a>manifestos <span class="op">=</span> manifestos.dropna(subset<span class="op">=</span>[<span class="st">"text"</span>]).copy()</span>
+<span id="cb19-3"><a href="#cb19-3" aria-hidden="true" tabindex="-1"></a>manifestos <span class="op">=</span> manifestos.sort_values(<span class="st">"date"</span>).reset_index(drop<span class="op">=</span><span class="va">True</span>)</span>
+<span id="cb19-4"><a href="#cb19-4" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb19-5"><a href="#cb19-5" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="st">"Количество манифестов"</span>, <span class="bu">len</span>(manifestos))</span></code></pre></div><button title="Скопировать текст" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-stdout">
+<pre><code>Количество манифестов 111</code></pre>
+</div>
+</div>
+<div id="4fe033d7-537f-4107-98db-a66893fff0fc" class="cell" data-execution_count="46">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb21"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb21-1"><a href="#cb21-1" aria-hidden="true" tabindex="-1"></a><span class="co"># Подсчитываем количество слов в каждом документе</span></span>
+<span id="cb21-2"><a href="#cb21-2" aria-hidden="true" tabindex="-1"></a>manifestos[<span class="st">"words"</span>] <span class="op">=</span> manifestos[<span class="st">"text"</span>].<span class="bu">str</span>.split().<span class="bu">str</span>.<span class="bu">len</span>()</span>
+<span id="cb21-3"><a href="#cb21-3" aria-hidden="true" tabindex="-1"></a>manifestos[[<span class="st">"title"</span>, <span class="st">"date"</span>, <span class="st">"words"</span>]].head()</span></code></pre></div><button title="Скопировать текст" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-display" data-execution_count="46">
+<div>
+
+
+<table class="dataframe caption-top table table-sm table-striped small" data-border="1">
+<thead>
+<tr class="header">
+<th data-quarto-table-cell-role="th"></th>
+<th data-quarto-table-cell-role="th">title</th>
+<th data-quarto-table-cell-role="th">date</th>
+<th data-quarto-table-cell-role="th">words</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<th data-quarto-table-cell-role="th">0</th>
+<td>The GNU Manifesto</td>
+<td>1985</td>
+<td>4492</td>
+</tr>
+<tr class="even">
+<th data-quarto-table-cell-role="th">1</th>
+<td>The Conscience of a Hacker (The Hacker Manifesto)</td>
+<td>1986</td>
+<td>929</td>
+</tr>
+<tr class="odd">
+<th data-quarto-table-cell-role="th">2</th>
+<td>Manifesto for the Unstable Media</td>
+<td>1987</td>
+<td>248</td>
+</tr>
+<tr class="even">
+<th data-quarto-table-cell-role="th">3</th>
+<td>The Crypto Anarchist Manifesto</td>
+<td>1988</td>
+<td>496</td>
+</tr>
+<tr class="odd">
+<th data-quarto-table-cell-role="th">4</th>
+<td>Cyberdada Manifesto</td>
+<td>1990</td>
+<td>2841</td>
+</tr>
+</tbody>
+</table>
+
+</div>
+</div>
+</div>
+<div id="eb182982-ef03-4860-a120-0fb1d3264090" class="cell" data-execution_count="48">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb22"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb22-1"><a href="#cb22-1" aria-hidden="true" tabindex="-1"></a><span class="co"># Пять самых коротких документов</span></span>
+<span id="cb22-2"><a href="#cb22-2" aria-hidden="true" tabindex="-1"></a>manifestos.sort_values(<span class="st">"words"</span>).head(<span class="dv">5</span>)[[<span class="st">"title"</span>, <span class="st">"date"</span>, <span class="st">"words"</span>]]</span></code></pre></div><button title="Скопировать текст" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-display" data-execution_count="48">
+<div>
+
+
+<table class="dataframe caption-top table table-sm table-striped small" data-border="1">
+<thead>
+<tr class="header">
+<th data-quarto-table-cell-role="th"></th>
+<th data-quarto-table-cell-role="th">title</th>
+<th data-quarto-table-cell-role="th">date</th>
+<th data-quarto-table-cell-role="th">words</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<th data-quarto-table-cell-role="th">65</th>
+<td>Lu's manifesto</td>
+<td>2017</td>
+<td>21</td>
+</tr>
+<tr class="even">
+<th data-quarto-table-cell-role="th">83</th>
+<td>web0 manifesto</td>
+<td>2022</td>
+<td>42</td>
+</tr>
+<tr class="odd">
+<th data-quarto-table-cell-role="th">77</th>
+<td>a MANIFESTO by Sadgirl</td>
+<td>2021</td>
+<td>77</td>
+</tr>
+<tr class="even">
+<th data-quarto-table-cell-role="th">89</th>
+<td>EYRE's Manifesto</td>
+<td>2023</td>
+<td>103</td>
+</tr>
+<tr class="odd">
+<th data-quarto-table-cell-role="th">45</th>
+<td>Iterative Book Development (IBD) Manifesto</td>
+<td>2012</td>
+<td>123</td>
+</tr>
+</tbody>
+</table>
+
+</div>
+</div>
+</div>
+<div id="199187f8-be30-4c99-a4e3-c37f6be8a655" class="cell" data-execution_count="50">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb23"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb23-1"><a href="#cb23-1" aria-hidden="true" tabindex="-1"></a><span class="co"># Пять самых длинных документов</span></span>
+<span id="cb23-2"><a href="#cb23-2" aria-hidden="true" tabindex="-1"></a>manifestos.sort_values(<span class="st">"words"</span>, ascending<span class="op">=</span><span class="va">False</span>).head(<span class="dv">5</span>)[[<span class="st">"title"</span>, <span class="st">"date"</span>, <span class="st">"words"</span>]]</span></code></pre></div><button title="Скопировать текст" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-display" data-execution_count="50">
+<div>
+
+
+<table class="dataframe caption-top table table-sm table-striped small" data-border="1">
+<thead>
+<tr class="header">
+<th data-quarto-table-cell-role="th"></th>
+<th data-quarto-table-cell-role="th">title</th>
+<th data-quarto-table-cell-role="th">date</th>
+<th data-quarto-table-cell-role="th">words</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<th data-quarto-table-cell-role="th">76</th>
+<td>The Yesterweb: Manifesto for the new web</td>
+<td>2021</td>
+<td>15636</td>
+</tr>
+<tr class="even">
+<th data-quarto-table-cell-role="th">102</th>
+<td>The Techno-Optimist Manifesto</td>
+<td>2023</td>
+<td>6254</td>
+</tr>
+<tr class="odd">
+<th data-quarto-table-cell-role="th">109</th>
+<td>What Is To Be Done? A Manifesto To Return To W...</td>
+<td>2024</td>
+<td>6053</td>
+</tr>
+<tr class="even">
+<th data-quarto-table-cell-role="th">21</th>
+<td>The COMsumer Manifesto</td>
+<td>2000</td>
+<td>5988</td>
+</tr>
+<tr class="odd">
+<th data-quarto-table-cell-role="th">7</th>
+<td>The CyberLeninist Manifesto</td>
+<td>1996</td>
+<td>5230</td>
+</tr>
+</tbody>
+</table>
+
+</div>
+</div>
+</div>
+<div id="49362302-a8da-4ecb-a4a2-38c38878a7aa" class="cell" data-execution_count="52">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb24"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb24-1"><a href="#cb24-1" aria-hidden="true" tabindex="-1"></a><span class="co"># Выделяем периоды публикации</span></span>
+<span id="cb24-2"><a href="#cb24-2" aria-hidden="true" tabindex="-1"></a>manifestos[<span class="st">"period"</span>] <span class="op">=</span> <span class="st">"2022"</span></span>
+<span id="cb24-3"><a href="#cb24-3" aria-hidden="true" tabindex="-1"></a>manifestos.loc[manifestos[<span class="st">"date"</span>] <span class="op">&lt;</span> <span class="dv">2022</span>, <span class="st">"period"</span>] <span class="op">=</span> <span class="st">"Before ChatGPT"</span></span>
+<span id="cb24-4"><a href="#cb24-4" aria-hidden="true" tabindex="-1"></a>manifestos.loc[manifestos[<span class="st">"date"</span>] <span class="op">&gt;</span> <span class="dv">2022</span>, <span class="st">"period"</span>] <span class="op">=</span> <span class="st">"After ChatGPT"</span></span>
+<span id="cb24-5"><a href="#cb24-5" aria-hidden="true" tabindex="-1"></a>manifestos[<span class="st">"period"</span>].value_counts()</span></code></pre></div><button title="Скопировать текст" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-display" data-execution_count="52">
+<pre><code>period
+Before ChatGPT    78
+After ChatGPT     26
+2022               7
+Name: count, dtype: int64</code></pre>
+</div>
+</div>
+<p>Документы разделяются на два основных периода: 1985–2021 и 2023–2024. Манифесты 2022 года рассматриваются отдельно, поскольку ChatGPT появился в конце этого года, а метаданные содержат только год публикации.</p>
+<div id="27c630cd-9ffd-4d36-9205-ebb53ee30c38" class="cell" data-execution_count="54">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb26"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb26-1"><a href="#cb26-1" aria-hidden="true" tabindex="-1"></a><span class="co"># Сравниваем количество и объем документов</span></span>
+<span id="cb26-2"><a href="#cb26-2" aria-hidden="true" tabindex="-1"></a>manifestos.groupby(<span class="st">"period"</span>)[<span class="st">"words"</span>].agg([<span class="st">"count"</span>, <span class="st">"mean"</span>, <span class="st">"median"</span>, <span class="st">"min"</span>, <span class="st">"max"</span>]).<span class="bu">round</span>(<span class="dv">1</span>)</span></code></pre></div><button title="Скопировать текст" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-display" data-execution_count="54">
+<div>
+
+
+<table class="dataframe caption-top table table-sm table-striped small" data-border="1">
+<thead>
+<tr class="header">
+<th data-quarto-table-cell-role="th"></th>
+<th data-quarto-table-cell-role="th">count</th>
+<th data-quarto-table-cell-role="th">mean</th>
+<th data-quarto-table-cell-role="th">median</th>
+<th data-quarto-table-cell-role="th">min</th>
+<th data-quarto-table-cell-role="th">max</th>
+</tr>
+<tr class="even">
+<th data-quarto-table-cell-role="th">period</th>
+<th data-quarto-table-cell-role="th"></th>
+<th data-quarto-table-cell-role="th"></th>
+<th data-quarto-table-cell-role="th"></th>
+<th data-quarto-table-cell-role="th"></th>
+<th data-quarto-table-cell-role="th"></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<th data-quarto-table-cell-role="th">2022</th>
+<td>7</td>
+<td>973.9</td>
+<td>843.0</td>
+<td>42</td>
+<td>2551</td>
+</tr>
+<tr class="even">
+<th data-quarto-table-cell-role="th">After ChatGPT</th>
+<td>26</td>
+<td>1514.2</td>
+<td>860.0</td>
+<td>103</td>
+<td>6254</td>
+</tr>
+<tr class="odd">
+<th data-quarto-table-cell-role="th">Before ChatGPT</th>
+<td>78</td>
+<td>1707.8</td>
+<td>914.0</td>
+<td>21</td>
+<td>15636</td>
+</tr>
+</tbody>
+</table>
+
+</div>
+</div>
+</div>
+<p>Несмотря на различия в количестве документов, медианные объемы текстов двух основных периодов близки (914 и 860 слов). При этом корпус неоднороден по длине документов, особенно в период 1985–2021. Ограничения по объему текстов не вводятся, однако возможное влияние длины манифестов на их векторную близость необходимо учитывать.</p>
+</section>
+<section id="векторизация-текста" class="level2">
+<h2 class="anchored" data-anchor-id="векторизация-текста">6. Векторизация текста</h2>
+<p>Для получения векторных представлений манифестов используем предобученную модель из библиотеки sentence_transformers. Модель учитывает контекст употребления слов, поэтому предварительно не удаляем стоп-слова и не проводим лемматизацию. Поскольку модель обрабатывает не более 128 токенов за один раз, разбиваем каждый документ на фрагменты по 120 токенов. Получаем вектор каждого фрагмента и усредняем их. Таким образом, каждый манифест представлен одним вектором размерности 384 независимо от длины текста. В результате получаем матрицу, которую далее используем для расчета косинусной близости между документами.</p>
+<div id="061e23eb-cd46-40b4-8d20-0680ade638fd" class="cell" data-execution_count="57">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb27"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb27-1"><a href="#cb27-1" aria-hidden="true" tabindex="-1"></a><span class="co"># Убираем пробелы и переносы строк</span></span>
+<span id="cb27-2"><a href="#cb27-2" aria-hidden="true" tabindex="-1"></a>manifestos[<span class="st">"clean_text"</span>] <span class="op">=</span> (manifestos[<span class="st">"text"</span>].<span class="bu">str</span>.replace(<span class="vs">r"</span><span class="dv">\s</span><span class="op">+</span><span class="vs">"</span>, <span class="st">" "</span>, regex<span class="op">=</span><span class="va">True</span>).<span class="bu">str</span>.strip())</span></code></pre></div><button title="Скопировать текст" class="code-copy-button"><i class="bi"></i></button></div>
+</div>
+<div id="7d6b264d-9518-4039-be29-cedb674d3b0f" class="cell" data-execution_count="59">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb28"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb28-1"><a href="#cb28-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> numpy <span class="im">as</span> np</span>
+<span id="cb28-2"><a href="#cb28-2" aria-hidden="true" tabindex="-1"></a><span class="im">from</span> sentence_transformers <span class="im">import</span> SentenceTransformer</span>
+<span id="cb28-3"><a href="#cb28-3" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb28-4"><a href="#cb28-4" aria-hidden="true" tabindex="-1"></a><span class="co"># Загружаем модель</span></span>
+<span id="cb28-5"><a href="#cb28-5" aria-hidden="true" tabindex="-1"></a>embedding_model <span class="op">=</span> SentenceTransformer(<span class="st">"sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2"</span>)</span>
+<span id="cb28-6"><a href="#cb28-6" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb28-7"><a href="#cb28-7" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="st">"Максимальная длина:"</span>, embedding_model.max_seq_length)</span>
+<span id="cb28-8"><a href="#cb28-8" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="st">"Размерность вектора:"</span>, embedding_model.get_sentence_embedding_dimension())</span></code></pre></div><button title="Скопировать текст" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-stdout">
+<pre><code>Максимальная длина: 128
+Размерность вектора: 384</code></pre>
+</div>
+</div>
+<div id="f5536217-da08-4583-81e2-b38e2b51c0e4" class="cell" data-execution_count="61">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb30"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb30-1"><a href="#cb30-1" aria-hidden="true" tabindex="-1"></a><span class="co"># Функция для векторизации</span></span>
+<span id="cb30-2"><a href="#cb30-2" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> document_embedding(text):</span>
+<span id="cb30-3"><a href="#cb30-3" aria-hidden="true" tabindex="-1"></a>    tokens <span class="op">=</span> embedding_model.tokenizer.encode(text, add_special_tokens<span class="op">=</span><span class="va">False</span>)</span>
+<span id="cb30-4"><a href="#cb30-4" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb30-5"><a href="#cb30-5" aria-hidden="true" tabindex="-1"></a>    chunks <span class="op">=</span> []</span>
+<span id="cb30-6"><a href="#cb30-6" aria-hidden="true" tabindex="-1"></a>    <span class="cf">for</span> i <span class="kw">in</span> <span class="bu">range</span>(<span class="dv">0</span>, <span class="bu">len</span>(tokens), <span class="dv">120</span>):</span>
+<span id="cb30-7"><a href="#cb30-7" aria-hidden="true" tabindex="-1"></a>        chunk <span class="op">=</span> embedding_model.tokenizer.decode(tokens[i:i<span class="op">+</span><span class="dv">120</span>])</span>
+<span id="cb30-8"><a href="#cb30-8" aria-hidden="true" tabindex="-1"></a>        chunks.append(chunk)</span>
+<span id="cb30-9"><a href="#cb30-9" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb30-10"><a href="#cb30-10" aria-hidden="true" tabindex="-1"></a>    vectors <span class="op">=</span> embedding_model.encode(chunks, show_progress_bar<span class="op">=</span><span class="va">False</span>)</span>
+<span id="cb30-11"><a href="#cb30-11" aria-hidden="true" tabindex="-1"></a>    <span class="cf">return</span> np.mean(vectors, axis<span class="op">=</span><span class="dv">0</span>)</span></code></pre></div><button title="Скопировать текст" class="code-copy-button"><i class="bi"></i></button></div>
+</div>
+<div id="d575f947-292e-4083-bf09-22cd49d4c113" class="cell" data-execution_count="63">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb31"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb31-1"><a href="#cb31-1" aria-hidden="true" tabindex="-1"></a><span class="co"># У меня не работал токенизатор, потому что оказалось значение nan в каком-то из текстов, поэтому удаляем</span></span>
+<span id="cb31-2"><a href="#cb31-2" aria-hidden="true" tabindex="-1"></a><span class="co"># документ с отсутствующим текстом</span></span>
+<span id="cb31-3"><a href="#cb31-3" aria-hidden="true" tabindex="-1"></a>manifestos <span class="op">=</span> manifestos.dropna(subset<span class="op">=</span>[<span class="st">"clean_text"</span>]).reset_index(drop<span class="op">=</span><span class="va">True</span>)</span>
+<span id="cb31-4"><a href="#cb31-4" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="st">"Количество документов:"</span>, <span class="bu">len</span>(manifestos))</span></code></pre></div><button title="Скопировать текст" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-stdout">
+<pre><code>Количество документов: 111</code></pre>
+</div>
+</div>
+<div id="72bd7f0b-7e5d-4dfc-b697-4f914158557d" class="cell" data-execution_count="65">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb33"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb33-1"><a href="#cb33-1" aria-hidden="true" tabindex="-1"></a>embeddings <span class="op">=</span> []</span>
+<span id="cb33-2"><a href="#cb33-2" aria-hidden="true" tabindex="-1"></a><span class="cf">for</span> text <span class="kw">in</span> manifestos[<span class="st">"clean_text"</span>]:</span>
+<span id="cb33-3"><a href="#cb33-3" aria-hidden="true" tabindex="-1"></a>    embeddings.append(document_embedding(text))</span>
+<span id="cb33-4"><a href="#cb33-4" aria-hidden="true" tabindex="-1"></a>embeddings <span class="op">=</span> np.array(embeddings)</span>
+<span id="cb33-5"><a href="#cb33-5" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(embeddings.shape)</span></code></pre></div><button title="Скопировать текст" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-stdout">
+<pre><code>(111, 384)</code></pre>
+</div>
+</div>
+</section>
+<section id="рассчитываем-косинусную-близость" class="level2">
+<h2 class="anchored" data-anchor-id="рассчитываем-косинусную-близость">7. Рассчитываем косинусную близость</h2>
+<p>Для сравнения векторных представлений манифестов используется косинусная близость. Она показывает сходство направлений векторов независимо от их абсолютной величины. Чем ближе значение к единице, тем выше сходство векторных представлений документов.</p>
+<div id="2b1ec675-57dd-4b22-867f-a684d76a57ec" class="cell" data-execution_count="68">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb35"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb35-1"><a href="#cb35-1" aria-hidden="true" tabindex="-1"></a><span class="im">from</span> sklearn.metrics <span class="im">import</span> pairwise_distances</span>
+<span id="cb35-2"><a href="#cb35-2" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb35-3"><a href="#cb35-3" aria-hidden="true" tabindex="-1"></a><span class="co"># Рассчитываем косинусные расстояния</span></span>
+<span id="cb35-4"><a href="#cb35-4" aria-hidden="true" tabindex="-1"></a>distances <span class="op">=</span> pairwise_distances(embeddings, metric<span class="op">=</span><span class="st">"cosine"</span>)</span>
+<span id="cb35-5"><a href="#cb35-5" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb35-6"><a href="#cb35-6" aria-hidden="true" tabindex="-1"></a><span class="co"># Преобразуем расстояния в значения близости</span></span>
+<span id="cb35-7"><a href="#cb35-7" aria-hidden="true" tabindex="-1"></a>similarity <span class="op">=</span> <span class="dv">1</span> <span class="op">-</span> distances</span>
+<span id="cb35-8"><a href="#cb35-8" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb35-9"><a href="#cb35-9" aria-hidden="true" tabindex="-1"></a><span class="co"># Создаем матрицу косинусной близости</span></span>
+<span id="cb35-10"><a href="#cb35-10" aria-hidden="true" tabindex="-1"></a>similarity_df <span class="op">=</span> pd.DataFrame(</span>
+<span id="cb35-11"><a href="#cb35-11" aria-hidden="true" tabindex="-1"></a>    similarity,</span>
+<span id="cb35-12"><a href="#cb35-12" aria-hidden="true" tabindex="-1"></a>    index<span class="op">=</span>manifestos[<span class="st">"title"</span>],</span>
+<span id="cb35-13"><a href="#cb35-13" aria-hidden="true" tabindex="-1"></a>    columns<span class="op">=</span>manifestos[<span class="st">"title"</span>]</span>
+<span id="cb35-14"><a href="#cb35-14" aria-hidden="true" tabindex="-1"></a>)</span>
+<span id="cb35-15"><a href="#cb35-15" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb35-16"><a href="#cb35-16" aria-hidden="true" tabindex="-1"></a>similarity_df.<span class="bu">round</span>(<span class="dv">3</span>).head(<span class="dv">5</span>)</span></code></pre></div><button title="Скопировать текст" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-display" data-execution_count="68">
+<div>
+
+
+<table class="dataframe caption-top table table-sm table-striped small" data-border="1">
+<thead>
+<tr class="header">
+<th data-quarto-table-cell-role="th">title</th>
+<th data-quarto-table-cell-role="th">The GNU Manifesto</th>
+<th data-quarto-table-cell-role="th">The Conscience of a Hacker (The Hacker Manifesto)</th>
+<th data-quarto-table-cell-role="th">Manifesto for the Unstable Media</th>
+<th data-quarto-table-cell-role="th">The Crypto Anarchist Manifesto</th>
+<th data-quarto-table-cell-role="th">Cyberdada Manifesto</th>
+<th data-quarto-table-cell-role="th">A Cypherpunk's Manifesto</th>
+<th data-quarto-table-cell-role="th">The Dutch Digital Citizens' Movement</th>
+<th data-quarto-table-cell-role="th">The CyberLeninist Manifesto</th>
+<th data-quarto-table-cell-role="th">Manifest: A Declaration of the Independence of Cyberspace</th>
+<th data-quarto-table-cell-role="th">DESKTOP IS</th>
+<th data-quarto-table-cell-role="th">...</th>
+<th data-quarto-table-cell-role="th">Melon’s Manifesto v1.1</th>
+<th data-quarto-table-cell-role="th">The Techno-Optimist Manifesto</th>
+<th data-quarto-table-cell-role="th">Decolonial AI Manyfesto</th>
+<th data-quarto-table-cell-role="th">Neonriser's manifesto</th>
+<th data-quarto-table-cell-role="th">This is Not My Side Hustle</th>
+<th data-quarto-table-cell-role="th">Chapkido manifesto</th>
+<th data-quarto-table-cell-role="th">cy83rpr1mm13's manifesto</th>
+<th data-quarto-table-cell-role="th">Site Manifesto by jade-everstone</th>
+<th data-quarto-table-cell-role="th">What Is To Be Done? A Manifesto To Return To Web 1.5</th>
+<th data-quarto-table-cell-role="th">Daryl Sun's "Web Manifesto"</th>
+</tr>
+<tr class="even">
+<th data-quarto-table-cell-role="th">title</th>
+<th data-quarto-table-cell-role="th"></th>
+<th data-quarto-table-cell-role="th"></th>
+<th data-quarto-table-cell-role="th"></th>
+<th data-quarto-table-cell-role="th"></th>
+<th data-quarto-table-cell-role="th"></th>
+<th data-quarto-table-cell-role="th"></th>
+<th data-quarto-table-cell-role="th"></th>
+<th data-quarto-table-cell-role="th"></th>
+<th data-quarto-table-cell-role="th"></th>
+<th data-quarto-table-cell-role="th"></th>
+<th data-quarto-table-cell-role="th"></th>
+<th data-quarto-table-cell-role="th"></th>
+<th data-quarto-table-cell-role="th"></th>
+<th data-quarto-table-cell-role="th"></th>
+<th data-quarto-table-cell-role="th"></th>
+<th data-quarto-table-cell-role="th"></th>
+<th data-quarto-table-cell-role="th"></th>
+<th data-quarto-table-cell-role="th"></th>
+<th data-quarto-table-cell-role="th"></th>
+<th data-quarto-table-cell-role="th"></th>
+<th data-quarto-table-cell-role="th"></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<th data-quarto-table-cell-role="th">The GNU Manifesto</th>
+<td>1.000</td>
+<td>0.437</td>
+<td>0.409</td>
+<td>0.555</td>
+<td>0.446</td>
+<td>0.500</td>
+<td>0.584</td>
+<td>0.486</td>
+<td>0.466</td>
+<td>0.336</td>
+<td>...</td>
+<td>0.481</td>
+<td>0.567</td>
+<td>0.384</td>
+<td>0.285</td>
+<td>0.574</td>
+<td>0.410</td>
+<td>0.428</td>
+<td>0.455</td>
+<td>0.567</td>
+<td>0.440</td>
+</tr>
+<tr class="even">
+<th data-quarto-table-cell-role="th">The Conscience of a Hacker (The Hacker Manifesto)</th>
+<td>0.437</td>
+<td>1.000</td>
+<td>0.324</td>
+<td>0.530</td>
+<td>0.530</td>
+<td>0.399</td>
+<td>0.296</td>
+<td>0.577</td>
+<td>0.497</td>
+<td>0.267</td>
+<td>...</td>
+<td>0.532</td>
+<td>0.511</td>
+<td>0.352</td>
+<td>0.353</td>
+<td>0.477</td>
+<td>0.455</td>
+<td>0.434</td>
+<td>0.361</td>
+<td>0.555</td>
+<td>0.576</td>
+</tr>
+<tr class="odd">
+<th data-quarto-table-cell-role="th">Manifesto for the Unstable Media</th>
+<td>0.409</td>
+<td>0.324</td>
+<td>1.000</td>
+<td>0.517</td>
+<td>0.519</td>
+<td>0.427</td>
+<td>0.602</td>
+<td>0.525</td>
+<td>0.462</td>
+<td>0.265</td>
+<td>...</td>
+<td>0.561</td>
+<td>0.596</td>
+<td>0.462</td>
+<td>0.300</td>
+<td>0.463</td>
+<td>0.567</td>
+<td>0.520</td>
+<td>0.611</td>
+<td>0.632</td>
+<td>0.494</td>
+</tr>
+<tr class="even">
+<th data-quarto-table-cell-role="th">The Crypto Anarchist Manifesto</th>
+<td>0.555</td>
+<td>0.530</td>
+<td>0.517</td>
+<td>1.000</td>
+<td>0.647</td>
+<td>0.710</td>
+<td>0.682</td>
+<td>0.628</td>
+<td>0.609</td>
+<td>0.243</td>
+<td>...</td>
+<td>0.610</td>
+<td>0.609</td>
+<td>0.549</td>
+<td>0.347</td>
+<td>0.506</td>
+<td>0.489</td>
+<td>0.494</td>
+<td>0.444</td>
+<td>0.627</td>
+<td>0.529</td>
+</tr>
+<tr class="odd">
+<th data-quarto-table-cell-role="th">Cyberdada Manifesto</th>
+<td>0.446</td>
+<td>0.530</td>
+<td>0.519</td>
+<td>0.647</td>
+<td>1.000</td>
+<td>0.521</td>
+<td>0.518</td>
+<td>0.476</td>
+<td>0.531</td>
+<td>0.445</td>
+<td>...</td>
+<td>0.687</td>
+<td>0.547</td>
+<td>0.539</td>
+<td>0.467</td>
+<td>0.467</td>
+<td>0.524</td>
+<td>0.598</td>
+<td>0.523</td>
+<td>0.635</td>
+<td>0.641</td>
+</tr>
+</tbody>
+</table>
+
+<p>5 rows × 111 columns</p>
+</div>
+</div>
+</div>
+<div id="f233bb3e-0371-4628-aa03-d241999f2041" class="cell" data-execution_count="70">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb36"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb36-1"><a href="#cb36-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> matplotlib.pyplot <span class="im">as</span> plt</span>
+<span id="cb36-2"><a href="#cb36-2" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> seaborn <span class="im">as</span> sns</span>
+<span id="cb36-3"><a href="#cb36-3" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb36-4"><a href="#cb36-4" aria-hidden="true" tabindex="-1"></a><span class="co"># Визуализация матрицы косинусной близости</span></span>
+<span id="cb36-5"><a href="#cb36-5" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> plot_heatmap(similarity_df):</span>
+<span id="cb36-6"><a href="#cb36-6" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb36-7"><a href="#cb36-7" aria-hidden="true" tabindex="-1"></a>    plt.figure(figsize<span class="op">=</span>(<span class="dv">20</span>, <span class="dv">18</span>), dpi<span class="op">=</span><span class="dv">150</span>)</span>
+<span id="cb36-8"><a href="#cb36-8" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb36-9"><a href="#cb36-9" aria-hidden="true" tabindex="-1"></a>    sns.heatmap(</span>
+<span id="cb36-10"><a href="#cb36-10" aria-hidden="true" tabindex="-1"></a>        similarity_df,</span>
+<span id="cb36-11"><a href="#cb36-11" aria-hidden="true" tabindex="-1"></a>        annot<span class="op">=</span><span class="va">False</span>,</span>
+<span id="cb36-12"><a href="#cb36-12" aria-hidden="true" tabindex="-1"></a>        cmap<span class="op">=</span><span class="st">"RdYlBu_r"</span>,</span>
+<span id="cb36-13"><a href="#cb36-13" aria-hidden="true" tabindex="-1"></a>        xticklabels<span class="op">=</span>manifestos[<span class="st">"date"</span>],</span>
+<span id="cb36-14"><a href="#cb36-14" aria-hidden="true" tabindex="-1"></a>        yticklabels<span class="op">=</span>manifestos[<span class="st">"date"</span>]</span>
+<span id="cb36-15"><a href="#cb36-15" aria-hidden="true" tabindex="-1"></a>    )</span>
+<span id="cb36-16"><a href="#cb36-16" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb36-17"><a href="#cb36-17" aria-hidden="true" tabindex="-1"></a>    plt.xticks(fontsize<span class="op">=</span><span class="dv">8</span>, rotation<span class="op">=</span><span class="dv">90</span>)</span>
+<span id="cb36-18"><a href="#cb36-18" aria-hidden="true" tabindex="-1"></a>    plt.yticks(fontsize<span class="op">=</span><span class="dv">8</span>, rotation<span class="op">=</span><span class="dv">0</span>)</span>
+<span id="cb36-19"><a href="#cb36-19" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb36-20"><a href="#cb36-20" aria-hidden="true" tabindex="-1"></a>    plt.title(<span class="st">"Cosine similarity of Internet manifestos"</span>)</span>
+<span id="cb36-21"><a href="#cb36-21" aria-hidden="true" tabindex="-1"></a>    plt.xlabel(<span class="st">"Year of publication"</span>)</span>
+<span id="cb36-22"><a href="#cb36-22" aria-hidden="true" tabindex="-1"></a>    plt.ylabel(<span class="st">"Year of publication"</span>)</span>
+<span id="cb36-23"><a href="#cb36-23" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb36-24"><a href="#cb36-24" aria-hidden="true" tabindex="-1"></a>    plt.tight_layout()</span>
+<span id="cb36-25"><a href="#cb36-25" aria-hidden="true" tabindex="-1"></a>    plt.show()</span>
+<span id="cb36-26"><a href="#cb36-26" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb36-27"><a href="#cb36-27" aria-hidden="true" tabindex="-1"></a>plot_heatmap(similarity_df)</span></code></pre></div><button title="Скопировать текст" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-display">
+<div>
+<figure class="figure">
+<p><img src="index_files/figure-html/cell-24-output-1.png" class="img-fluid figure-img"></p>
+</figure>
+</div>
+</div>
+</div>
+<p>На тепловой карте выделяется область повышенной косинусной близости между манифестами 2023–2024. Однако высокие значения близости наблюдаются также при сравнении этих документов с отдельными манифестами предшествующих лет, особенно 2020–2022. Таким образом, сходство поздних манифестов не ограничивается периодом после появления ChatGPT.</p>
+<p>В более раннем периоде близость между манифестами распределена неоднородно и не показывает устойчивой зависимости. Поскольку каждый документ представлен отдельной строкой и столбцом, визуальная выраженность отдельных областей зависит также от количества манифестов, опубликованных в соответствующие годы. Для дальнейшего анализа необходимо агрегировать значения косинусной близости по годам публикации.</p>
+<section id="агрегирование-косинусной-близости-по-годам" class="level3">
+<h3 class="anchored" data-anchor-id="агрегирование-косинусной-близости-по-годам">7.1. Агрегирование косинусной близости по годам</h3>
+<p>Чтобы количество документов каждого года не определяло размер соответствующей области на тепловой карте, рассчитаем среднюю косинусную близость для каждой пары лет. Сравнение документов с самими собой исключим из расчета.</p>
+<div id="c86b5f65-a4f5-428e-8346-cedcb9dd9623" class="cell" data-execution_count="406">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb37"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb37-1"><a href="#cb37-1" aria-hidden="true" tabindex="-1"></a><span class="co"># Получаем список годов публикации</span></span>
+<span id="cb37-2"><a href="#cb37-2" aria-hidden="true" tabindex="-1"></a>years <span class="op">=</span> <span class="bu">sorted</span>(manifestos[<span class="st">"date"</span>].unique())</span>
+<span id="cb37-3"><a href="#cb37-3" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb37-4"><a href="#cb37-4" aria-hidden="true" tabindex="-1"></a>matrix <span class="op">=</span> similarity.copy()</span>
+<span id="cb37-5"><a href="#cb37-5" aria-hidden="true" tabindex="-1"></a>np.fill_diagonal(matrix, np.nan)</span>
+<span id="cb37-6"><a href="#cb37-6" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb37-7"><a href="#cb37-7" aria-hidden="true" tabindex="-1"></a><span class="co"># Создаем таблицу средней близости по годам</span></span>
+<span id="cb37-8"><a href="#cb37-8" aria-hidden="true" tabindex="-1"></a>year_similarity <span class="op">=</span> pd.DataFrame(index<span class="op">=</span>years, columns<span class="op">=</span>years, dtype<span class="op">=</span><span class="bu">float</span>)</span>
+<span id="cb37-9"><a href="#cb37-9" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb37-10"><a href="#cb37-10" aria-hidden="true" tabindex="-1"></a><span class="cf">for</span> y1 <span class="kw">in</span> years:</span>
+<span id="cb37-11"><a href="#cb37-11" aria-hidden="true" tabindex="-1"></a>    <span class="cf">for</span> y2 <span class="kw">in</span> years:</span>
+<span id="cb37-12"><a href="#cb37-12" aria-hidden="true" tabindex="-1"></a>        values <span class="op">=</span> matrix[manifestos[<span class="st">"date"</span>] <span class="op">==</span> y1][:, manifestos[<span class="st">"date"</span>] <span class="op">==</span> y2]</span>
+<span id="cb37-13"><a href="#cb37-13" aria-hidden="true" tabindex="-1"></a>        <span class="cf">if</span> <span class="kw">not</span> np.isnan(values).<span class="bu">all</span>():</span>
+<span id="cb37-14"><a href="#cb37-14" aria-hidden="true" tabindex="-1"></a>            year_similarity.loc[y1, y2] <span class="op">=</span> np.nanmean(values)</span>
+<span id="cb37-15"><a href="#cb37-15" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb37-16"><a href="#cb37-16" aria-hidden="true" tabindex="-1"></a>year_similarity.<span class="bu">round</span>(<span class="dv">3</span>)</span></code></pre></div><button title="Скопировать текст" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-display" data-execution_count="406">
+<div>
+
+
+<table class="dataframe caption-top table table-sm table-striped small" data-border="1">
+<thead>
+<tr class="header">
+<th data-quarto-table-cell-role="th"></th>
+<th data-quarto-table-cell-role="th">1985</th>
+<th data-quarto-table-cell-role="th">1986</th>
+<th data-quarto-table-cell-role="th">1987</th>
+<th data-quarto-table-cell-role="th">1988</th>
+<th data-quarto-table-cell-role="th">1990</th>
+<th data-quarto-table-cell-role="th">1993</th>
+<th data-quarto-table-cell-role="th">1994</th>
+<th data-quarto-table-cell-role="th">1996</th>
+<th data-quarto-table-cell-role="th">1997</th>
+<th data-quarto-table-cell-role="th">1998</th>
+<th data-quarto-table-cell-role="th">...</th>
+<th data-quarto-table-cell-role="th">2014</th>
+<th data-quarto-table-cell-role="th">2015</th>
+<th data-quarto-table-cell-role="th">2016</th>
+<th data-quarto-table-cell-role="th">2017</th>
+<th data-quarto-table-cell-role="th">2019</th>
+<th data-quarto-table-cell-role="th">2020</th>
+<th data-quarto-table-cell-role="th">2021</th>
+<th data-quarto-table-cell-role="th">2022</th>
+<th data-quarto-table-cell-role="th">2023</th>
+<th data-quarto-table-cell-role="th">2024</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<th data-quarto-table-cell-role="th">1985</th>
+<td>NaN</td>
+<td>0.437</td>
+<td>0.409</td>
+<td>0.555</td>
+<td>0.446</td>
+<td>0.500</td>
+<td>0.584</td>
+<td>0.476</td>
+<td>0.460</td>
+<td>0.516</td>
+<td>...</td>
+<td>0.461</td>
+<td>0.487</td>
+<td>0.426</td>
+<td>0.063</td>
+<td>0.514</td>
+<td>0.512</td>
+<td>0.448</td>
+<td>0.393</td>
+<td>0.427</td>
+<td>0.479</td>
+</tr>
+<tr class="even">
+<th data-quarto-table-cell-role="th">1986</th>
+<td>0.437</td>
+<td>NaN</td>
+<td>0.324</td>
+<td>0.530</td>
+<td>0.530</td>
+<td>0.399</td>
+<td>0.296</td>
+<td>0.537</td>
+<td>0.475</td>
+<td>0.315</td>
+<td>...</td>
+<td>0.505</td>
+<td>0.415</td>
+<td>0.469</td>
+<td>0.456</td>
+<td>0.479</td>
+<td>0.367</td>
+<td>0.438</td>
+<td>0.429</td>
+<td>0.456</td>
+<td>0.476</td>
+</tr>
+<tr class="odd">
+<th data-quarto-table-cell-role="th">1987</th>
+<td>0.409</td>
+<td>0.324</td>
+<td>NaN</td>
+<td>0.517</td>
+<td>0.519</td>
+<td>0.427</td>
+<td>0.602</td>
+<td>0.494</td>
+<td>0.556</td>
+<td>0.188</td>
+<td>...</td>
+<td>0.558</td>
+<td>0.496</td>
+<td>0.482</td>
+<td>0.130</td>
+<td>0.513</td>
+<td>0.597</td>
+<td>0.435</td>
+<td>0.404</td>
+<td>0.485</td>
+<td>0.548</td>
+</tr>
+<tr class="even">
+<th data-quarto-table-cell-role="th">1988</th>
+<td>0.555</td>
+<td>0.530</td>
+<td>0.517</td>
+<td>NaN</td>
+<td>0.647</td>
+<td>0.710</td>
+<td>0.682</td>
+<td>0.618</td>
+<td>0.524</td>
+<td>0.327</td>
+<td>...</td>
+<td>0.607</td>
+<td>0.542</td>
+<td>0.492</td>
+<td>0.161</td>
+<td>0.562</td>
+<td>0.630</td>
+<td>0.485</td>
+<td>0.449</td>
+<td>0.506</td>
+<td>0.515</td>
+</tr>
+<tr class="odd">
+<th data-quarto-table-cell-role="th">1990</th>
+<td>0.446</td>
+<td>0.530</td>
+<td>0.519</td>
+<td>0.647</td>
+<td>NaN</td>
+<td>0.521</td>
+<td>0.518</td>
+<td>0.504</td>
+<td>0.572</td>
+<td>0.284</td>
+<td>...</td>
+<td>0.606</td>
+<td>0.544</td>
+<td>0.593</td>
+<td>0.326</td>
+<td>0.585</td>
+<td>0.509</td>
+<td>0.542</td>
+<td>0.541</td>
+<td>0.566</td>
+<td>0.565</td>
+</tr>
+<tr class="even">
+<th data-quarto-table-cell-role="th">1993</th>
+<td>0.500</td>
+<td>0.399</td>
+<td>0.427</td>
+<td>0.710</td>
+<td>0.521</td>
+<td>NaN</td>
+<td>0.621</td>
+<td>0.588</td>
+<td>0.483</td>
+<td>0.407</td>
+<td>...</td>
+<td>0.511</td>
+<td>0.489</td>
+<td>0.394</td>
+<td>0.092</td>
+<td>0.529</td>
+<td>0.540</td>
+<td>0.463</td>
+<td>0.396</td>
+<td>0.461</td>
+<td>0.518</td>
+</tr>
+<tr class="odd">
+<th data-quarto-table-cell-role="th">1994</th>
+<td>0.584</td>
+<td>0.296</td>
+<td>0.602</td>
+<td>0.682</td>
+<td>0.518</td>
+<td>0.621</td>
+<td>NaN</td>
+<td>0.608</td>
+<td>0.535</td>
+<td>0.441</td>
+<td>...</td>
+<td>0.579</td>
+<td>0.583</td>
+<td>0.450</td>
+<td>-0.078</td>
+<td>0.598</td>
+<td>0.768</td>
+<td>0.514</td>
+<td>0.428</td>
+<td>0.499</td>
+<td>0.561</td>
+</tr>
+<tr class="even">
+<th data-quarto-table-cell-role="th">1996</th>
+<td>0.476</td>
+<td>0.537</td>
+<td>0.494</td>
+<td>0.618</td>
+<td>0.504</td>
+<td>0.588</td>
+<td>0.608</td>
+<td>0.652</td>
+<td>0.573</td>
+<td>0.307</td>
+<td>...</td>
+<td>0.553</td>
+<td>0.506</td>
+<td>0.479</td>
+<td>0.176</td>
+<td>0.583</td>
+<td>0.627</td>
+<td>0.509</td>
+<td>0.470</td>
+<td>0.535</td>
+<td>0.608</td>
+</tr>
+<tr class="odd">
+<th data-quarto-table-cell-role="th">1997</th>
+<td>0.460</td>
+<td>0.475</td>
+<td>0.556</td>
+<td>0.524</td>
+<td>0.572</td>
+<td>0.483</td>
+<td>0.535</td>
+<td>0.573</td>
+<td>0.540</td>
+<td>0.273</td>
+<td>...</td>
+<td>0.563</td>
+<td>0.501</td>
+<td>0.498</td>
+<td>0.172</td>
+<td>0.555</td>
+<td>0.557</td>
+<td>0.500</td>
+<td>0.492</td>
+<td>0.535</td>
+<td>0.583</td>
+</tr>
+<tr class="even">
+<th data-quarto-table-cell-role="th">1998</th>
+<td>0.516</td>
+<td>0.315</td>
+<td>0.188</td>
+<td>0.327</td>
+<td>0.284</td>
+<td>0.407</td>
+<td>0.441</td>
+<td>0.307</td>
+<td>0.273</td>
+<td>NaN</td>
+<td>...</td>
+<td>0.306</td>
+<td>0.344</td>
+<td>0.246</td>
+<td>0.067</td>
+<td>0.331</td>
+<td>0.368</td>
+<td>0.314</td>
+<td>0.214</td>
+<td>0.231</td>
+<td>0.268</td>
+</tr>
+<tr class="odd">
+<th data-quarto-table-cell-role="th">1999</th>
+<td>0.580</td>
+<td>0.494</td>
+<td>0.495</td>
+<td>0.634</td>
+<td>0.555</td>
+<td>0.556</td>
+<td>0.613</td>
+<td>0.563</td>
+<td>0.527</td>
+<td>0.337</td>
+<td>...</td>
+<td>0.570</td>
+<td>0.519</td>
+<td>0.502</td>
+<td>0.100</td>
+<td>0.591</td>
+<td>0.557</td>
+<td>0.541</td>
+<td>0.487</td>
+<td>0.555</td>
+<td>0.614</td>
+</tr>
+<tr class="even">
+<th data-quarto-table-cell-role="th">2000</th>
+<td>0.573</td>
+<td>0.444</td>
+<td>0.527</td>
+<td>0.588</td>
+<td>0.597</td>
+<td>0.507</td>
+<td>0.605</td>
+<td>0.527</td>
+<td>0.545</td>
+<td>0.351</td>
+<td>...</td>
+<td>0.548</td>
+<td>0.556</td>
+<td>0.516</td>
+<td>0.150</td>
+<td>0.570</td>
+<td>0.549</td>
+<td>0.507</td>
+<td>0.461</td>
+<td>0.522</td>
+<td>0.564</td>
+</tr>
+<tr class="odd">
+<th data-quarto-table-cell-role="th">2001</th>
+<td>0.337</td>
+<td>0.385</td>
+<td>0.259</td>
+<td>0.380</td>
+<td>0.372</td>
+<td>0.307</td>
+<td>0.350</td>
+<td>0.331</td>
+<td>0.345</td>
+<td>0.289</td>
+<td>...</td>
+<td>0.356</td>
+<td>0.340</td>
+<td>0.314</td>
+<td>0.145</td>
+<td>0.353</td>
+<td>0.336</td>
+<td>0.288</td>
+<td>0.294</td>
+<td>0.294</td>
+<td>0.307</td>
+</tr>
+<tr class="even">
+<th data-quarto-table-cell-role="th">2002</th>
+<td>0.482</td>
+<td>0.275</td>
+<td>0.460</td>
+<td>0.554</td>
+<td>0.381</td>
+<td>0.607</td>
+<td>0.709</td>
+<td>0.535</td>
+<td>0.474</td>
+<td>0.482</td>
+<td>...</td>
+<td>0.500</td>
+<td>0.497</td>
+<td>0.407</td>
+<td>-0.048</td>
+<td>0.532</td>
+<td>0.751</td>
+<td>0.455</td>
+<td>0.414</td>
+<td>0.452</td>
+<td>0.502</td>
+</tr>
+<tr class="odd">
+<th data-quarto-table-cell-role="th">2007</th>
+<td>0.552</td>
+<td>0.359</td>
+<td>0.445</td>
+<td>0.513</td>
+<td>0.485</td>
+<td>0.419</td>
+<td>0.530</td>
+<td>0.448</td>
+<td>0.467</td>
+<td>0.358</td>
+<td>...</td>
+<td>0.472</td>
+<td>0.453</td>
+<td>0.426</td>
+<td>0.092</td>
+<td>0.548</td>
+<td>0.615</td>
+<td>0.464</td>
+<td>0.446</td>
+<td>0.478</td>
+<td>0.501</td>
+</tr>
+<tr class="even">
+<th data-quarto-table-cell-role="th">2008</th>
+<td>0.575</td>
+<td>0.405</td>
+<td>0.539</td>
+<td>0.585</td>
+<td>0.476</td>
+<td>0.566</td>
+<td>0.628</td>
+<td>0.553</td>
+<td>0.506</td>
+<td>0.346</td>
+<td>...</td>
+<td>0.512</td>
+<td>0.517</td>
+<td>0.454</td>
+<td>0.091</td>
+<td>0.541</td>
+<td>0.604</td>
+<td>0.487</td>
+<td>0.432</td>
+<td>0.487</td>
+<td>0.553</td>
+</tr>
+<tr class="odd">
+<th data-quarto-table-cell-role="th">2009</th>
+<td>0.504</td>
+<td>0.544</td>
+<td>0.534</td>
+<td>0.561</td>
+<td>0.550</td>
+<td>0.500</td>
+<td>0.553</td>
+<td>0.561</td>
+<td>0.544</td>
+<td>0.343</td>
+<td>...</td>
+<td>0.564</td>
+<td>0.513</td>
+<td>0.518</td>
+<td>0.247</td>
+<td>0.600</td>
+<td>0.580</td>
+<td>0.532</td>
+<td>0.513</td>
+<td>0.556</td>
+<td>0.614</td>
+</tr>
+<tr class="even">
+<th data-quarto-table-cell-role="th">2010</th>
+<td>0.475</td>
+<td>0.411</td>
+<td>0.533</td>
+<td>0.507</td>
+<td>0.499</td>
+<td>0.411</td>
+<td>0.482</td>
+<td>0.442</td>
+<td>0.454</td>
+<td>0.290</td>
+<td>...</td>
+<td>0.468</td>
+<td>0.450</td>
+<td>0.439</td>
+<td>0.197</td>
+<td>0.459</td>
+<td>0.460</td>
+<td>0.416</td>
+<td>0.378</td>
+<td>0.433</td>
+<td>0.470</td>
+</tr>
+<tr class="odd">
+<th data-quarto-table-cell-role="th">2011</th>
+<td>0.478</td>
+<td>0.407</td>
+<td>0.442</td>
+<td>0.415</td>
+<td>0.455</td>
+<td>0.303</td>
+<td>0.421</td>
+<td>0.384</td>
+<td>0.417</td>
+<td>0.393</td>
+<td>...</td>
+<td>0.432</td>
+<td>0.442</td>
+<td>0.424</td>
+<td>0.081</td>
+<td>0.406</td>
+<td>0.437</td>
+<td>0.334</td>
+<td>0.295</td>
+<td>0.326</td>
+<td>0.379</td>
+</tr>
+<tr class="even">
+<th data-quarto-table-cell-role="th">2012</th>
+<td>0.479</td>
+<td>0.455</td>
+<td>0.434</td>
+<td>0.512</td>
+<td>0.468</td>
+<td>0.545</td>
+<td>0.508</td>
+<td>0.509</td>
+<td>0.486</td>
+<td>0.381</td>
+<td>...</td>
+<td>0.482</td>
+<td>0.471</td>
+<td>0.443</td>
+<td>0.143</td>
+<td>0.524</td>
+<td>0.540</td>
+<td>0.434</td>
+<td>0.409</td>
+<td>0.443</td>
+<td>0.492</td>
+</tr>
+<tr class="odd">
+<th data-quarto-table-cell-role="th">2013</th>
+<td>0.549</td>
+<td>0.502</td>
+<td>0.500</td>
+<td>0.663</td>
+<td>0.478</td>
+<td>0.676</td>
+<td>0.636</td>
+<td>0.648</td>
+<td>0.519</td>
+<td>0.371</td>
+<td>...</td>
+<td>0.535</td>
+<td>0.507</td>
+<td>0.465</td>
+<td>0.100</td>
+<td>0.574</td>
+<td>0.635</td>
+<td>0.499</td>
+<td>0.448</td>
+<td>0.514</td>
+<td>0.564</td>
+</tr>
+<tr class="even">
+<th data-quarto-table-cell-role="th">2014</th>
+<td>0.461</td>
+<td>0.505</td>
+<td>0.558</td>
+<td>0.607</td>
+<td>0.606</td>
+<td>0.511</td>
+<td>0.579</td>
+<td>0.553</td>
+<td>0.563</td>
+<td>0.306</td>
+<td>...</td>
+<td>0.516</td>
+<td>0.526</td>
+<td>0.513</td>
+<td>0.222</td>
+<td>0.574</td>
+<td>0.589</td>
+<td>0.533</td>
+<td>0.513</td>
+<td>0.566</td>
+<td>0.601</td>
+</tr>
+<tr class="odd">
+<th data-quarto-table-cell-role="th">2015</th>
+<td>0.487</td>
+<td>0.415</td>
+<td>0.496</td>
+<td>0.542</td>
+<td>0.544</td>
+<td>0.489</td>
+<td>0.583</td>
+<td>0.506</td>
+<td>0.501</td>
+<td>0.344</td>
+<td>...</td>
+<td>0.526</td>
+<td>0.464</td>
+<td>0.479</td>
+<td>0.138</td>
+<td>0.536</td>
+<td>0.560</td>
+<td>0.489</td>
+<td>0.450</td>
+<td>0.498</td>
+<td>0.534</td>
+</tr>
+<tr class="even">
+<th data-quarto-table-cell-role="th">2016</th>
+<td>0.426</td>
+<td>0.469</td>
+<td>0.482</td>
+<td>0.492</td>
+<td>0.593</td>
+<td>0.394</td>
+<td>0.450</td>
+<td>0.479</td>
+<td>0.498</td>
+<td>0.246</td>
+<td>...</td>
+<td>0.513</td>
+<td>0.479</td>
+<td>0.441</td>
+<td>0.234</td>
+<td>0.524</td>
+<td>0.499</td>
+<td>0.479</td>
+<td>0.482</td>
+<td>0.518</td>
+<td>0.561</td>
+</tr>
+<tr class="odd">
+<th data-quarto-table-cell-role="th">2017</th>
+<td>0.063</td>
+<td>0.456</td>
+<td>0.130</td>
+<td>0.161</td>
+<td>0.326</td>
+<td>0.092</td>
+<td>-0.078</td>
+<td>0.176</td>
+<td>0.172</td>
+<td>0.067</td>
+<td>...</td>
+<td>0.222</td>
+<td>0.138</td>
+<td>0.234</td>
+<td>NaN</td>
+<td>0.159</td>
+<td>-0.003</td>
+<td>0.156</td>
+<td>0.216</td>
+<td>0.195</td>
+<td>0.223</td>
+</tr>
+<tr class="even">
+<th data-quarto-table-cell-role="th">2019</th>
+<td>0.514</td>
+<td>0.479</td>
+<td>0.513</td>
+<td>0.562</td>
+<td>0.585</td>
+<td>0.529</td>
+<td>0.598</td>
+<td>0.583</td>
+<td>0.555</td>
+<td>0.331</td>
+<td>...</td>
+<td>0.574</td>
+<td>0.536</td>
+<td>0.524</td>
+<td>0.159</td>
+<td>0.631</td>
+<td>0.653</td>
+<td>0.587</td>
+<td>0.572</td>
+<td>0.622</td>
+<td>0.668</td>
+</tr>
+<tr class="odd">
+<th data-quarto-table-cell-role="th">2020</th>
+<td>0.512</td>
+<td>0.367</td>
+<td>0.597</td>
+<td>0.630</td>
+<td>0.509</td>
+<td>0.540</td>
+<td>0.768</td>
+<td>0.627</td>
+<td>0.557</td>
+<td>0.368</td>
+<td>...</td>
+<td>0.589</td>
+<td>0.560</td>
+<td>0.499</td>
+<td>-0.003</td>
+<td>0.653</td>
+<td>NaN</td>
+<td>0.543</td>
+<td>0.492</td>
+<td>0.561</td>
+<td>0.593</td>
+</tr>
+<tr class="even">
+<th data-quarto-table-cell-role="th">2021</th>
+<td>0.448</td>
+<td>0.438</td>
+<td>0.435</td>
+<td>0.485</td>
+<td>0.542</td>
+<td>0.463</td>
+<td>0.514</td>
+<td>0.509</td>
+<td>0.500</td>
+<td>0.314</td>
+<td>...</td>
+<td>0.533</td>
+<td>0.489</td>
+<td>0.479</td>
+<td>0.156</td>
+<td>0.587</td>
+<td>0.543</td>
+<td>0.585</td>
+<td>0.578</td>
+<td>0.634</td>
+<td>0.678</td>
+</tr>
+<tr class="odd">
+<th data-quarto-table-cell-role="th">2022</th>
+<td>0.393</td>
+<td>0.429</td>
+<td>0.404</td>
+<td>0.449</td>
+<td>0.541</td>
+<td>0.396</td>
+<td>0.428</td>
+<td>0.470</td>
+<td>0.492</td>
+<td>0.214</td>
+<td>...</td>
+<td>0.513</td>
+<td>0.450</td>
+<td>0.482</td>
+<td>0.216</td>
+<td>0.572</td>
+<td>0.492</td>
+<td>0.578</td>
+<td>0.548</td>
+<td>0.615</td>
+<td>0.641</td>
+</tr>
+<tr class="even">
+<th data-quarto-table-cell-role="th">2023</th>
+<td>0.427</td>
+<td>0.456</td>
+<td>0.485</td>
+<td>0.506</td>
+<td>0.566</td>
+<td>0.461</td>
+<td>0.499</td>
+<td>0.535</td>
+<td>0.535</td>
+<td>0.231</td>
+<td>...</td>
+<td>0.566</td>
+<td>0.498</td>
+<td>0.518</td>
+<td>0.195</td>
+<td>0.622</td>
+<td>0.561</td>
+<td>0.634</td>
+<td>0.615</td>
+<td>0.665</td>
+<td>0.717</td>
+</tr>
+<tr class="odd">
+<th data-quarto-table-cell-role="th">2024</th>
+<td>0.479</td>
+<td>0.476</td>
+<td>0.548</td>
+<td>0.515</td>
+<td>0.565</td>
+<td>0.518</td>
+<td>0.561</td>
+<td>0.608</td>
+<td>0.583</td>
+<td>0.268</td>
+<td>...</td>
+<td>0.601</td>
+<td>0.534</td>
+<td>0.561</td>
+<td>0.223</td>
+<td>0.668</td>
+<td>0.593</td>
+<td>0.678</td>
+<td>0.641</td>
+<td>0.717</td>
+<td>0.783</td>
+</tr>
+</tbody>
+</table>
+
+<p>31 rows × 31 columns</p>
+</div>
+</div>
+</div>
+<div id="cd7381cd-af6d-422e-b646-7c2033d02989" class="cell" data-execution_count="408">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb38"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb38-1"><a href="#cb38-1" aria-hidden="true" tabindex="-1"></a><span class="co"># Визуализируем среднюю косинусную близость по годам</span></span>
+<span id="cb38-2"><a href="#cb38-2" aria-hidden="true" tabindex="-1"></a>plt.figure(figsize<span class="op">=</span>(<span class="dv">14</span>, <span class="dv">12</span>), dpi<span class="op">=</span><span class="dv">150</span>)</span>
+<span id="cb38-3"><a href="#cb38-3" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb38-4"><a href="#cb38-4" aria-hidden="true" tabindex="-1"></a>sns.heatmap(year_similarity, cmap<span class="op">=</span><span class="st">"RdYlBu_r"</span>, annot<span class="op">=</span><span class="va">False</span>)</span>
+<span id="cb38-5"><a href="#cb38-5" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb38-6"><a href="#cb38-6" aria-hidden="true" tabindex="-1"></a>plt.title(<span class="st">"Mean cosine similarity by publication year"</span>)</span>
+<span id="cb38-7"><a href="#cb38-7" aria-hidden="true" tabindex="-1"></a>plt.xlabel(<span class="st">"Year of publication"</span>)</span>
+<span id="cb38-8"><a href="#cb38-8" aria-hidden="true" tabindex="-1"></a>plt.ylabel(<span class="st">"Year of publication"</span>)</span>
+<span id="cb38-9"><a href="#cb38-9" aria-hidden="true" tabindex="-1"></a>plt.xticks(rotation<span class="op">=</span><span class="dv">90</span>)</span>
+<span id="cb38-10"><a href="#cb38-10" aria-hidden="true" tabindex="-1"></a>plt.yticks(rotation<span class="op">=</span><span class="dv">0</span>)</span>
+<span id="cb38-11"><a href="#cb38-11" aria-hidden="true" tabindex="-1"></a>plt.tight_layout()</span>
+<span id="cb38-12"><a href="#cb38-12" aria-hidden="true" tabindex="-1"></a>plt.show()</span></code></pre></div><button title="Скопировать текст" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-display">
+<div>
+<figure class="figure">
+<p><img src="index_files/figure-html/cell-26-output-1.png" class="img-fluid figure-img"></p>
+</figure>
+</div>
+</div>
+</div>
+<p>На тепловой карте каждому году соответствует одна строка и один столбец независимо от количества документов. Белые ячейки на диагонали соответствуют годам, представленным только одним манифестом.</p>
+<ul>
+<li>В правом нижнем углу сохраняется область повышенной близости между манифестами 2023–2024. Следовательно, наблюдение на предыдущей карте нельзя объяснить только большим количеством поздних документов.</li>
+<li>Повышенная близость характерна также для документов 2019–2022. Четкой границы между периодами до и после появления ChatGPT не наблюдается.</li>
+<li>Высокие значения встречаются и между хронологически удаленными документами, например между манифестами 1994 и 2020, 2002 и 2020.</li>
+<li>Документы 2017 демонстрируют особенно низкую близость к остальному корпусу.</li>
+</ul>
+<div id="e6463231-b816-4577-9d8a-7639a168ebc2" class="cell" data-execution_count="412">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb39"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb39-1"><a href="#cb39-1" aria-hidden="true" tabindex="-1"></a><span class="co">#Средняя косинусная близость внутри периодов и между ними</span></span>
+<span id="cb39-2"><a href="#cb39-2" aria-hidden="true" tabindex="-1"></a><span class="co">#Сравниваем средние значения по парам документов, исключая самосравнения и тексты 2022.</span></span>
+<span id="cb39-3"><a href="#cb39-3" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb39-4"><a href="#cb39-4" aria-hidden="true" tabindex="-1"></a>after <span class="op">=</span> manifestos[<span class="st">"date"</span>] <span class="op">&gt;</span> <span class="dv">2022</span></span>
+<span id="cb39-5"><a href="#cb39-5" aria-hidden="true" tabindex="-1"></a>matrix <span class="op">=</span> similarity.copy()</span>
+<span id="cb39-6"><a href="#cb39-6" aria-hidden="true" tabindex="-1"></a>np.fill_diagonal(matrix, np.nan)</span>
+<span id="cb39-7"><a href="#cb39-7" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb39-8"><a href="#cb39-8" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="st">"До ChatGPT:"</span>, np.nanmean(matrix[before][:, before]).<span class="bu">round</span>(<span class="dv">3</span>))</span>
+<span id="cb39-9"><a href="#cb39-9" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="st">"После ChatGPT:"</span>, np.nanmean(matrix[after][:, after]).<span class="bu">round</span>(<span class="dv">3</span>))</span>
+<span id="cb39-10"><a href="#cb39-10" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="st">"Между периодами:"</span>, np.nanmean(matrix[before][:, after]).<span class="bu">round</span>(<span class="dv">3</span>))</span></code></pre></div><button title="Скопировать текст" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-stdout">
+<pre><code>До ChatGPT: 0.48
+После ChatGPT: 0.69
+Между периодами: 0.514</code></pre>
+</div>
+</div>
+<p>Это показывает, что поздние документы сохраняют сходство с ранними, хотя состав и продолжительность периодов различаются.</p>
+</section>
+<section id="бонус-tf-idf" class="level3">
+<h3 class="anchored" data-anchor-id="бонус-tf-idf">БОНУС: TF-IDF</h3>
+<p>Просто любопытно стало посмотреть характерную лексику, хотя уже понятно, что она будет различаться, потому что все манифесты написаны о разных аспектах интернета. Это не абсолютная частотность.</p>
+<div id="62e666b4-0cc3-44db-89b6-f150bf89efb8" class="cell" data-execution_count="447">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb41"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb41-1"><a href="#cb41-1" aria-hidden="true" tabindex="-1"></a><span class="im">from</span> sklearn.feature_extraction.text <span class="im">import</span> TfidfVectorizer</span>
+<span id="cb41-2"><a href="#cb41-2" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb41-3"><a href="#cb41-3" aria-hidden="true" tabindex="-1"></a>vectorizer <span class="op">=</span> TfidfVectorizer(</span>
+<span id="cb41-4"><a href="#cb41-4" aria-hidden="true" tabindex="-1"></a>    stop_words<span class="op">=</span><span class="st">"english"</span>,</span>
+<span id="cb41-5"><a href="#cb41-5" aria-hidden="true" tabindex="-1"></a>    ngram_range<span class="op">=</span>(<span class="dv">1</span>, <span class="dv">2</span>),</span>
+<span id="cb41-6"><a href="#cb41-6" aria-hidden="true" tabindex="-1"></a>    min_df<span class="op">=</span><span class="dv">2</span></span>
+<span id="cb41-7"><a href="#cb41-7" aria-hidden="true" tabindex="-1"></a>)</span>
+<span id="cb41-8"><a href="#cb41-8" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb41-9"><a href="#cb41-9" aria-hidden="true" tabindex="-1"></a>tfidf_df <span class="op">=</span> pd.DataFrame(</span>
+<span id="cb41-10"><a href="#cb41-10" aria-hidden="true" tabindex="-1"></a>    vectorizer.fit_transform(manifestos[<span class="st">"clean_text"</span>]).toarray(),</span>
+<span id="cb41-11"><a href="#cb41-11" aria-hidden="true" tabindex="-1"></a>    columns<span class="op">=</span>vectorizer.get_feature_names_out(),</span>
+<span id="cb41-12"><a href="#cb41-12" aria-hidden="true" tabindex="-1"></a>    index<span class="op">=</span>manifestos.index</span>
+<span id="cb41-13"><a href="#cb41-13" aria-hidden="true" tabindex="-1"></a>)</span>
+<span id="cb41-14"><a href="#cb41-14" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb41-15"><a href="#cb41-15" aria-hidden="true" tabindex="-1"></a><span class="co"># Сравниваем средние веса слов и словосочетаний</span></span>
+<span id="cb41-16"><a href="#cb41-16" aria-hidden="true" tabindex="-1"></a>difference <span class="op">=</span> tfidf_df[after].mean() <span class="op">-</span> tfidf_df[before].mean()</span>
+<span id="cb41-17"><a href="#cb41-17" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb41-18"><a href="#cb41-18" aria-hidden="true" tabindex="-1"></a>pd.DataFrame({</span>
+<span id="cb41-19"><a href="#cb41-19" aria-hidden="true" tabindex="-1"></a>    <span class="st">"Before ChatGPT"</span>: difference.nsmallest(<span class="dv">20</span>).index,</span>
+<span id="cb41-20"><a href="#cb41-20" aria-hidden="true" tabindex="-1"></a>    <span class="st">"After ChatGPT"</span>: difference.nlargest(<span class="dv">20</span>).index</span>
+<span id="cb41-21"><a href="#cb41-21" aria-hidden="true" tabindex="-1"></a>})</span></code></pre></div><button title="Скопировать текст" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-display" data-execution_count="447">
+<div>
+
+
+<table class="dataframe caption-top table table-sm table-striped small" data-border="1">
+<thead>
+<tr class="header">
+<th data-quarto-table-cell-role="th"></th>
+<th data-quarto-table-cell-role="th">Before ChatGPT</th>
+<th data-quarto-table-cell-role="th">After ChatGPT</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<th data-quarto-table-cell-role="th">0</th>
+<td>software</td>
+<td>social media</td>
+</tr>
+<tr class="even">
+<th data-quarto-table-cell-role="th">1</th>
+<td>information</td>
+<td>website</td>
+</tr>
+<tr class="odd">
+<th data-quarto-table-cell-role="th">2</th>
+<td>open</td>
+<td>web</td>
+</tr>
+<tr class="even">
+<th data-quarto-table-cell-role="th">3</th>
+<td>interface</td>
+<td>social</td>
+</tr>
+<tr class="odd">
+<th data-quarto-table-cell-role="th">4</th>
+<td>public</td>
+<td>sites</td>
+</tr>
+<tr class="even">
+<th data-quarto-table-cell-role="th">5</th>
+<td>access</td>
+<td>just</td>
+</tr>
+<tr class="odd">
+<th data-quarto-table-cell-role="th">6</th>
+<td>world</td>
+<td>websites</td>
+</tr>
+<tr class="even">
+<th data-quarto-table-cell-role="th">7</th>
+<td>desktop</td>
+<td>like</td>
+</tr>
+<tr class="odd">
+<th data-quarto-table-cell-role="th">8</th>
+<td>rights</td>
+<td>don</td>
+</tr>
+<tr class="even">
+<th data-quarto-table-cell-role="th">9</th>
+<td>dead</td>
+<td>internet</td>
+</tr>
+<tr class="odd">
+<th data-quarto-table-cell-role="th">10</th>
+<td>hacker</td>
+<td>people</td>
+</tr>
+<tr class="even">
+<th data-quarto-table-cell-role="th">11</th>
+<td>users</td>
+<td>media</td>
+</tr>
+<tr class="odd">
+<th data-quarto-table-cell-role="th">12</th>
+<td>global</td>
+<td>neocities</td>
+</tr>
+<tr class="even">
+<th data-quarto-table-cell-role="th">13</th>
+<td>data</td>
+<td>want</td>
+</tr>
+<tr class="odd">
+<th data-quarto-table-cell-role="th">14</th>
+<td>hardware</td>
+<td>believe</td>
+</tr>
+<tr class="even">
+<th data-quarto-table-cell-role="th">15</th>
+<td>culture</td>
+<td>ai</td>
+</tr>
+<tr class="odd">
+<th data-quarto-table-cell-role="th">16</th>
+<td>privacy</td>
+<td>things</td>
+</tr>
+<tr class="even">
+<th data-quarto-table-cell-role="th">17</th>
+<td>gnu</td>
+<td>site</td>
+</tr>
+<tr class="odd">
+<th data-quarto-table-cell-role="th">18</th>
+<td>production</td>
+<td>personal</td>
+</tr>
+<tr class="even">
+<th data-quarto-table-cell-role="th">19</th>
+<td>book</td>
+<td>online</td>
+</tr>
+</tbody>
+</table>
+
+</div>
+</div>
+</div>
+<p>Что здесь интересно - В ранних текстах заметнее лексика цифровых прав, открытости информации (software, information, access, rights, privacy) - В поздних текстах выделяется лексика повседневного пользовательского опыта, персональных сайтов и социальных сетей (social media, website, neocities, html, platforms). - Слово ai входит в список характерной лексики позднего периода, но занимает не первое место. - Слова want и believe позволяют предположить различия в риторике манифестов, однако это требует отдельной проверки.</p>
+</section>
+</section>
+<section id="иерархическая-кластеризация" class="level2">
+<h2 class="anchored" data-anchor-id="иерархическая-кластеризация">8. Иерархическая кластеризация</h2>
+<p>Для поиска групп манифестов с близкими векторными представлениями используется иерархическая кластеризация. Расстояние между документами определяется на основе косинусного растояния, объединение кластеров осуществляется методом среднего расстояния. Результаты кластеризации визуализируются с помощью дендрограммы.</p>
+<div id="670cc332-7298-4d37-b9cf-7545e3ef6f93" class="cell" data-execution_count="75">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb42"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb42-1"><a href="#cb42-1" aria-hidden="true" tabindex="-1"></a><span class="im">from</span> scipy.cluster.hierarchy <span class="im">import</span> dendrogram, linkage</span>
+<span id="cb42-2"><a href="#cb42-2" aria-hidden="true" tabindex="-1"></a><span class="im">from</span> scipy.spatial.distance <span class="im">import</span> squareform</span>
+<span id="cb42-3"><a href="#cb42-3" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb42-4"><a href="#cb42-4" aria-hidden="true" tabindex="-1"></a>linkage_matrix <span class="op">=</span> linkage(squareform(distances), method<span class="op">=</span><span class="st">"average"</span>)</span></code></pre></div><button title="Скопировать текст" class="code-copy-button"><i class="bi"></i></button></div>
+</div>
+<div id="3c03601f-8ed4-468f-b507-5c58c8070bec" class="cell" data-execution_count="77">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb43"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb43-1"><a href="#cb43-1" aria-hidden="true" tabindex="-1"></a><span class="im">from</span> matplotlib.lines <span class="im">import</span> Line2D</span>
+<span id="cb43-2"><a href="#cb43-2" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb43-3"><a href="#cb43-3" aria-hidden="true" tabindex="-1"></a>period_colors <span class="op">=</span> {</span>
+<span id="cb43-4"><a href="#cb43-4" aria-hidden="true" tabindex="-1"></a>    <span class="st">"Before ChatGPT"</span>: <span class="st">"#0047FF"</span>,</span>
+<span id="cb43-5"><a href="#cb43-5" aria-hidden="true" tabindex="-1"></a>    <span class="st">"2022"</span>: <span class="st">"#7B2CBF"</span>,</span>
+<span id="cb43-6"><a href="#cb43-6" aria-hidden="true" tabindex="-1"></a>    <span class="st">"After ChatGPT"</span>: <span class="st">"#E60026"</span>,</span>
+<span id="cb43-7"><a href="#cb43-7" aria-hidden="true" tabindex="-1"></a>    <span class="st">"Mixed"</span>: <span class="st">"#222222"</span></span>
+<span id="cb43-8"><a href="#cb43-8" aria-hidden="true" tabindex="-1"></a>}</span>
+<span id="cb43-9"><a href="#cb43-9" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb43-10"><a href="#cb43-10" aria-hidden="true" tabindex="-1"></a><span class="co"># Формируем подписи документов</span></span>
+<span id="cb43-11"><a href="#cb43-11" aria-hidden="true" tabindex="-1"></a>labels <span class="op">=</span> manifestos[<span class="st">"date"</span>].astype(<span class="bu">str</span>) <span class="op">+</span> <span class="st">" — "</span> <span class="op">+</span> manifestos[<span class="st">"title"</span>]</span>
+<span id="cb43-12"><a href="#cb43-12" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb43-13"><a href="#cb43-13" aria-hidden="true" tabindex="-1"></a>n <span class="op">=</span> <span class="bu">len</span>(manifestos)</span>
+<span id="cb43-14"><a href="#cb43-14" aria-hidden="true" tabindex="-1"></a>cluster_leaves <span class="op">=</span> {i: [i] <span class="cf">for</span> i <span class="kw">in</span> <span class="bu">range</span>(n)}</span>
+<span id="cb43-15"><a href="#cb43-15" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb43-16"><a href="#cb43-16" aria-hidden="true" tabindex="-1"></a><span class="cf">for</span> i, row <span class="kw">in</span> <span class="bu">enumerate</span>(linkage_matrix):</span>
+<span id="cb43-17"><a href="#cb43-17" aria-hidden="true" tabindex="-1"></a>    c1, c2 <span class="op">=</span> <span class="bu">int</span>(row[<span class="dv">0</span>]), <span class="bu">int</span>(row[<span class="dv">1</span>])</span>
+<span id="cb43-18"><a href="#cb43-18" aria-hidden="true" tabindex="-1"></a>    cluster_leaves[n <span class="op">+</span> i] <span class="op">=</span> cluster_leaves[c1] <span class="op">+</span> cluster_leaves[c2]</span>
+<span id="cb43-19"><a href="#cb43-19" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb43-20"><a href="#cb43-20" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> link_color_func(cluster_id):</span>
+<span id="cb43-21"><a href="#cb43-21" aria-hidden="true" tabindex="-1"></a>    periods <span class="op">=</span> {</span>
+<span id="cb43-22"><a href="#cb43-22" aria-hidden="true" tabindex="-1"></a>        manifestos.iloc[i][<span class="st">"period"</span>]</span>
+<span id="cb43-23"><a href="#cb43-23" aria-hidden="true" tabindex="-1"></a>        <span class="cf">for</span> i <span class="kw">in</span> cluster_leaves[cluster_id]}</span>
+<span id="cb43-24"><a href="#cb43-24" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb43-25"><a href="#cb43-25" aria-hidden="true" tabindex="-1"></a>    <span class="cf">if</span> <span class="bu">len</span>(periods) <span class="op">==</span> <span class="dv">1</span>:</span>
+<span id="cb43-26"><a href="#cb43-26" aria-hidden="true" tabindex="-1"></a>        <span class="cf">return</span> period_colors[<span class="bu">list</span>(periods)[<span class="dv">0</span>]]</span>
+<span id="cb43-27"><a href="#cb43-27" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb43-28"><a href="#cb43-28" aria-hidden="true" tabindex="-1"></a>    <span class="cf">return</span> period_colors[<span class="st">"Mixed"</span>]</span>
+<span id="cb43-29"><a href="#cb43-29" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb43-30"><a href="#cb43-30" aria-hidden="true" tabindex="-1"></a><span class="co"># Строим дендрограмму</span></span>
+<span id="cb43-31"><a href="#cb43-31" aria-hidden="true" tabindex="-1"></a>fig, ax <span class="op">=</span> plt.subplots(figsize<span class="op">=</span>(<span class="dv">22</span>, <span class="dv">42</span>), dpi<span class="op">=</span><span class="dv">150</span>)</span>
+<span id="cb43-32"><a href="#cb43-32" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb43-33"><a href="#cb43-33" aria-hidden="true" tabindex="-1"></a>ddata <span class="op">=</span> dendrogram(</span>
+<span id="cb43-34"><a href="#cb43-34" aria-hidden="true" tabindex="-1"></a>    linkage_matrix,</span>
+<span id="cb43-35"><a href="#cb43-35" aria-hidden="true" tabindex="-1"></a>    labels<span class="op">=</span>labels.values,</span>
+<span id="cb43-36"><a href="#cb43-36" aria-hidden="true" tabindex="-1"></a>    orientation<span class="op">=</span><span class="st">"left"</span>,</span>
+<span id="cb43-37"><a href="#cb43-37" aria-hidden="true" tabindex="-1"></a>    leaf_font_size<span class="op">=</span><span class="dv">10</span>,</span>
+<span id="cb43-38"><a href="#cb43-38" aria-hidden="true" tabindex="-1"></a>    link_color_func<span class="op">=</span>link_color_func,</span>
+<span id="cb43-39"><a href="#cb43-39" aria-hidden="true" tabindex="-1"></a>    ax<span class="op">=</span>ax</span>
+<span id="cb43-40"><a href="#cb43-40" aria-hidden="true" tabindex="-1"></a>)</span>
+<span id="cb43-41"><a href="#cb43-41" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb43-42"><a href="#cb43-42" aria-hidden="true" tabindex="-1"></a><span class="cf">for</span> tick, i <span class="kw">in</span> <span class="bu">zip</span>(ax.get_yticklabels(), ddata[<span class="st">"leaves"</span>]):</span>
+<span id="cb43-43"><a href="#cb43-43" aria-hidden="true" tabindex="-1"></a>    tick.set_color(period_colors[manifestos.iloc[i][<span class="st">"period"</span>]])</span>
+<span id="cb43-44"><a href="#cb43-44" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb43-45"><a href="#cb43-45" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb43-46"><a href="#cb43-46" aria-hidden="true" tabindex="-1"></a>legend_elements <span class="op">=</span> [</span>
+<span id="cb43-47"><a href="#cb43-47" aria-hidden="true" tabindex="-1"></a>    Line2D([<span class="dv">0</span>], [<span class="dv">0</span>], color<span class="op">=</span>color, lw<span class="op">=</span><span class="dv">3</span>, label<span class="op">=</span>period)</span>
+<span id="cb43-48"><a href="#cb43-48" aria-hidden="true" tabindex="-1"></a>    <span class="cf">for</span> period, color <span class="kw">in</span> period_colors.items()</span>
+<span id="cb43-49"><a href="#cb43-49" aria-hidden="true" tabindex="-1"></a>]</span>
+<span id="cb43-50"><a href="#cb43-50" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb43-51"><a href="#cb43-51" aria-hidden="true" tabindex="-1"></a>ax.legend(handles<span class="op">=</span>legend_elements, loc<span class="op">=</span><span class="st">"upper right"</span>)</span>
+<span id="cb43-52"><a href="#cb43-52" aria-hidden="true" tabindex="-1"></a>ax.set_title(<span class="st">"Hierarchical clustering of Internet manifestos"</span>)</span>
+<span id="cb43-53"><a href="#cb43-53" aria-hidden="true" tabindex="-1"></a>ax.set_xlabel(<span class="st">"Cosine distance"</span>)</span>
+<span id="cb43-54"><a href="#cb43-54" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb43-55"><a href="#cb43-55" aria-hidden="true" tabindex="-1"></a>plt.tight_layout()</span>
+<span id="cb43-56"><a href="#cb43-56" aria-hidden="true" tabindex="-1"></a>plt.show()</span></code></pre></div><button title="Скопировать текст" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-display">
+<div>
+<figure class="figure">
+<p><img src="index_files/figure-html/cell-30-output-1.png" class="img-fluid figure-img"></p>
+</figure>
+</div>
+</div>
+</div>
+<p>По дендрограмме поздние манифесты действительно концентрируются в одной крупной ветви, но не образуют полностью обособленной группы. Внутри этой же ветви присутствуют манифесты 2014–2022.</p>
+<p>При этом можно выделить три типа групп: - группы, состоящие исключительно из поздних манифестов. - смешанные группы, объединяющие документы до и после появления ChatGPT. - группы ранних манифестов, объединяющие документы с большой хронологической дистанцией.</p>
+<p>Это согласуется с результатами тепловой карты, где повышенная близость поздних документов наблюдается, но однозначного хронологического разрыва нет.</p>
+<p><strong>Выберем два кластера для качественной интерпретации по дендрограмме</strong>: хронологически однородный и смешанный. Посмотрим сходство поздних манифестов между собой и их связь с документами предшествующего периода.</p>
+<p><strong>1. Хронологически однородный кластер:</strong> - Breaking Tweets: A Web0 Manifesto (2023); - We Are Not At Crossroads. My Yesterweb Manifesto (2023); - The Manifesto of MarshmelloSUCKS (2023).</p>
+<p>Анализ этих текстов позволит выяснить, какие общие идеи и риторические особенности могут объяснять близость векторных представлений манифестов, опубликованных после появления ChatGPT.</p>
+<p><strong>2. Хронологически смешанный кластер:</strong> - My Web Manifesto by arrowheads (2019); - Why the Social Internet Is Unbearable Now (2023); - Death of the Original Cyberspace (2023); - What Is To Be Done? A Manifesto To Return To Web 1.5 (2024); - Chapkido Manifesto (2024).</p>
+<p>Анализ этой группы позволит проследить возможную преемственность идей и выяснить, насколько проблематика поздних манифестов отличается от проблематики более ранних текстов.</p>
+</section>
+<section id="выводы" class="level2">
+<h2 class="anchored" data-anchor-id="выводы">Выводы</h2>
+<section id="о-выбранных-двух-кластерах" class="level3">
+<h3 class="anchored" data-anchor-id="о-выбранных-двух-кластерах">О выбранных двух кластерах</h3>
+<p>В двух группах текстов есть несколько общих мотивов, которые помогают объяснить близость их векторных представлений.</p>
+<p><strong>Первый кластер: манифесты 2023 года</strong></p>
+<p>В <em>Breaking Tweets, My Yesterweb Manifesto и The Manifesto of MarshmelloSUCKS</em> авторы противопоставляют коммерциализированному интернету пространство свободного творчества и самостоятельного создания сайтов. При этом акценты различаются. В <em>Breaking Tweets</em> преобладает критика экономической модели Web 2.0 и Web3, в <em>My Yesterweb Manifesto</em> — технических и эстетических особенностей современного веба, а в <em>The Manifesto of MarshmelloSUCKS</em> — ограничений индивидуального самовыражения.</p>
+<p><strong>Второй кластер: манифесты 2019–2024 гг.</strong></p>
+<p>В этот кластер входят документы, опубликованные как до, так и после появления ChatGPT. Уже в <em>My Web Manifesto (2019)</em> автор критикует монополизацию интернета, сбор персональных данных, алгоритмы и стандартизацию пользовательских профилей. В качестве альтернативы он предлагает создание персонального сайта на Neocities. Аналогичная проблематика обнаруживается в более поздних текстах. Например, в <em>Manifesto To Return To Web 1.5</em> автор предлагает переосмыслить прошлое интернета и его возможностей с сохранением полезных достижений Web 2.0. Ранний интернет становится культурным идеалом, к которому обращаются пользователи, не имеющие непосредственного опыта его существования.</p>
+<p><strong>Таким образом, граница 2022 года не разделяет рассматриваемые документы по содержанию: манифесты 2023–2024 годов продолжают дискуссии, которые велись в предыдущие годы.</strong></p>
+<p>О всех кластерах важно сказать то, что их близость может быть связана с принадлежностью авторов к общему культурному движению и циркуляцией идей внутри интернет-сообществ. Например, в <em>Chapkido Manifesto</em> автор непосредственно ссылается на манифесты <em>Sadness</em> и материалы <em>Yesterweb</em>, а в <em>Breaking Tweets</em> рассказывается о знакомстве с <em>Yesterweb</em> и проектом Web0.</p>
+</section>
+<section id="в-целом-о-манифестах" class="level3">
+<h3 class="anchored" data-anchor-id="в-целом-о-манифестах">В целом о манифестах</h3>
+<p>Это условная историко-культурная периодизация интернет-манифестов в целом</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Период</th>
+<th>Документы и культурный контекст</th>
+<th>Основная проблематика</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1980–1990-е гг.</td>
+<td><em>The Hacker Manifesto</em> (1986), <em>A Cypherpunk’s Manifesto</em> (1993), <em>A Declaration of the Independence of Cyberspace</em> (1996)</td>
+<td>Свобода информации, автономия киберпространства, приватность</td>
+</tr>
+<tr class="even">
+<td>2000-е — начало 2010-х гг.</td>
+<td>Хактивизм, Anonymous, <em>Guerilla Open Access Manifesto</em> (2008)</td>
+<td>Свободный доступ к информации, противодействие цензуре и контролю</td>
+</tr>
+<tr class="odd">
+<td>2013 г. и последующие годы</td>
+<td>Разоблачения Эдварда Сноудена, дискуссии о цифровом наблюдении</td>
+<td>Массовая слежка, анонимность, защита персональных данных</td>
+</tr>
+<tr class="even">
+<td>2019–2024 гг.</td>
+<td>IndieWeb, Yesterweb, Neocities, Web0</td>
+<td>Критика платформ, алгоритмов и коммерциализации, возвращение к персональным сайтам</td>
+</tr>
+</tbody>
+</table>
+<p>Кластерный анализ позволяет обнаружить группы, соотносящиеся с исторически сложившимися направлениями интернет-культуры: хакерской этикой, движением шифропанков, хактивизмом и свободной культурой. Примечательно, что в отдельных ветвях дендрограммы объединяются документы, опубликованные с разницей в несколько десятилетий.</p>
+<p>Например, группа манифестов про шифропанков, анонимность и цифровой активизм. На дендрограмме в одну ветвь объединяются: - The Crypto Anarchist Manifesto (1988); - A Cypherpunk’s Manifesto (1993); - A CryptoParty Manifesto (2012); - #youbroketheinternet (2013); - We Are Anonymous (2013); - A Manifesto for the Truth (2013).</p>
+<p>В одной ветви оказываются документы ранней криптоанархистской культуры и цифрового активизма начала 2010-х. Манифест Эрика Хьюза 1993 уже формулирует необходимость защиты приватности и использования криптографии для сохранения свободы коммуникации. Можно предположить, что проблематика цифровой автономии, получившая широкий общественный резонанс после разоблачений Сноудена в 2013, сохраняет связь с идеями, сформулированными несколькими десятилетиями ранее.</p>
+</section>
+<section id="перспективы-исследования" class="level3">
+<h3 class="anchored" data-anchor-id="перспективы-исследования">Перспективы исследования</h3>
+<p>В дальнейшем можно расширить корпус интернет-манифестов и сравнить его содержание на разных этапах развития цифровых технологий. Проверить, совпадают ли изменения в истории интернета с изменениями в представлениях его пользователей.</p>
+<p>Отдельно интересно проследить сходства между фрагментами манифестов. Сравнение отдельных высказываний, цитат и гиперссылок поможет зафиксировать, как идеи переходят из одного текста в другой и как их переосмысляют авторы разных поколений (например, сетевой граф построить).</p>
+<p>Также можно исследовать изменение контекстов. Переосмысление идеалов скорости и глобальности интернета и установить, когда и в каких группах манифестов возникают альтернативные ценности при одних и тех же терминах.</p>
+<p>Наконец, можно исследовать, как изменился сам жанр интернет-манифеста: его цифровая форма, язык, риторика и способы воздействия на читателя. Однако этой проблематикой уже занимается Анна в рамках диссертационного проекта Poetics of Operability: Internet Manifestos from the 1980s to the 2020s, поэтому будем ждать :)</p>
+
+
+</section>
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Скопировано");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Скопировано");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+      window.quartoDecorateExternalLinks = function (root) {
+     var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+          if (!link.classList.contains('no-external-icon')) {
+          }
+        }
+      }
+      };
+      window.quartoDecorateExternalLinks(window.document);
+    // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+    // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+    const hideOnEscAndFocusOut = {
+      name: 'hideOnEscAndFocusOut',
+      defaultValue: true,
+      fn(instance) {
+        const dismiss = () => {
+          // A show scheduled by the trigger delay would otherwise reopen it
+          instance.clearDelayTimeouts();
+          instance.hide();
+        };
+        const onKeyDown = (event) => {
+          if (event.key !== 'Escape') {
+            return;
+          }
+          // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+          // except an open reveal.js slide menu, which Esc should close too.
+          // The menu handles keys only when its keyboard option is on.
+          const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+            window.Reveal.getConfig().menu?.keyboard !== false;
+          if (!menuHandlesEsc) {
+            event.stopPropagation();
+          }
+          if (instance.popper.contains(window.document.activeElement)) {
+            // Disabled while refocusing so the focus trigger does not reopen it
+            instance.disable();
+            instance.reference.focus();
+            instance.enable();
+          }
+          dismiss();
+        };
+        const onFocusOut = (event) => {
+          const target = event.relatedTarget;
+          if (target && !instance.reference.contains(target) &&
+              !instance.popper.contains(target)) {
+            dismiss();
+          }
+        };
+        // On the trigger too: a click trigger (code-annotations: select) has no
+        // blur handling. Attached for the instance's lifetime so leaving the
+        // trigger also cancels a show still pending on the trigger delay.
+        instance.reference.addEventListener('focusout', onFocusOut);
+        return {
+          onShow() {
+            window.document.addEventListener('keydown', onKeyDown, true);
+            instance.popper.addEventListener('focusout', onFocusOut);
+          },
+          onHide() {
+            window.document.removeEventListener('keydown', onKeyDown, true);
+            instance.popper.removeEventListener('focusout', onFocusOut);
+          },
+          onDestroy() {
+            instance.reference.removeEventListener('focusout', onFocusOut);
+          },
+        };
+      },
+    };
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+        plugins: [hideOnEscAndFocusOut],
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          // Each band is positioned against its own containing block, which is
+          // not the offsetParent of the lines, so place it from client rects.
+          const placeBand = (band, firstEl, lastEl, codeBlock) => {
+            const container = band.offsetParent;
+            if (container === null) {
+              return;
+            }
+            const containerRect = container.getBoundingClientRect();
+            // Reveal.js scales slides with a transform, so convert client
+            // pixels back to the CSS pixels of the container.
+            const scale = containerRect.height / container.offsetHeight || 1;
+            const firstRect = firstEl.getBoundingClientRect();
+            const lastRect = lastEl.getBoundingClientRect();
+            const top = (firstRect.top - containerRect.top) / scale - container.clientTop + container.scrollTop;
+            const height = (lastRect.bottom - firstRect.top) / scale;
+            band.style.top = top - 2 + "px";
+            band.style.height = height + 4 + "px";
+            if (codeBlock) {
+              // Without the copy button wrapper, the containing block is wider
+              // than the code block, so span the code block explicitly.
+              const blockRect = codeBlock.getBoundingClientRect();
+              band.style.left = (blockRect.left - containerRect.left) / scale - container.clientLeft + container.scrollLeft + "px";
+              band.style.width = blockRect.width / scale + "px";
+            }
+          };
+          if (lineIds.length > 0) {
+            const el = window.document.getElementById(lineIds[0]);
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const parent = el.parentElement.parentElement;
+            // cook up a div (if necessary) and position it
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
+            }
+            placeBand(div, el, lastEl, parent.closest("div.sourceCode") || parent);
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
+            }
+            placeBand(gutterDiv, el, lastEl);
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+  <script type="application/javascript">
+  window.quartoScrollableRegionsLabels = {"code":"Прокручиваемый код","output":"Прокручиваемый вывод"};
+  </script>
+</div> <!-- /content -->
+
+
+
+
+</body></html>
